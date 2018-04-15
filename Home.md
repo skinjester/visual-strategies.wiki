@@ -17,7 +17,7 @@ Download this file:
 [synthetic_rsa.pem](http://skinjester.com/workshop/synthetic_rsa.pem)
 
 Open a Terminal window and type the following (you can copy-paste this):
-ssh -i "synthetic_rsa.pem" ubuntu@ec2-54-186-215-27.us-west-2.compute.amazonaws.com
+    ssh -i "synthetic_rsa.pem" ubuntu@ec2-54-186-215-27.us-west-2.compute.amazonaws.com
 
 The CLI is used to execute rendering scripts on the server
 
