@@ -14,7 +14,6 @@ Painting images is accomplished by running scripts on the server. I've provided 
 
 ## Create the Command Line Interface (CLI)
 Download this file:
-[synthetic_rsa.pem](https://www.dropbox.com/s/8lxm2dzkt2g3pmd/synthetic_rsa.pem?dl=0)
 
 The CLI is used to execute rendering scripts on the server
 
