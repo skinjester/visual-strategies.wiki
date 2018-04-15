@@ -13,6 +13,9 @@ We'll use our laptops to organize our template images before having the AI paint
 Painting images is accomplished by running scripts on the server. I've provided basic scripts for you to edit [edit in what? how?] and will show you how to run those scripts. First let's create the user interface.
 
 ## Create the Command Line Interface (CLI)
+Download this file:
+[synthetic_rsa.pem](https://www.dropbox.com/s/8lxm2dzkt2g3pmd/synthetic_rsa.pem?dl=0)
+
 The CLI is used to execute rendering scripts on the server
 
 
@@ -27,3 +30,4 @@ before we send them off to be painted by the AI
 
 Each participant is assigned 2 GPU's on an EC2 server running in the cloud
 Check your group assignement to 
+
