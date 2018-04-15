@@ -1,3 +1,4 @@
+# Starry Night
 Here are some examples of Vincent Van Gogh's Starry Night, often used as an example to verify that the neural-style code is working properly. The version we're using is one of several available implementations, which runs in the programming languaga, Lua
 
 The Starry Night image looks OK, but we can go deeper.
