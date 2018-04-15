@@ -16,13 +16,15 @@ Painting images is accomplished by running scripts on the server. I've provided 
 FYI THIS WILL ONLY WORK FOR THIS CLASS RN
 WARNING DO NOT TYPE "ACTIVATE SKYNET" DO NOT EVEN THINK IT1!
 Download this file:
-[synthetic_rsa.pem](http://skinjester.com/workshop/synthetic_rsa.pem)
+`[synthetic_rsa.pem](http://skinjester.com/workshop/synthetic_rsa.pem)`
 
 Open a Terminal window and type the following (you can copy-paste this):
 
-chmod 400 synthetic_rsa.pem
+`chmod 400 synthetic_rsa.pem`
 
-ssh -i "synthetic_rsa.pem" ubuntu@ec2-54-186-215-27.us-west-2.compute.amazonaws.com
+Then this:
+
+`ssh -i "synthetic_rsa.pem" ubuntu@ec2-54-186-215-27.us-west-2.compute.amazonaws.com`
 
 
 The CLI is used to execute rendering scripts on the server
@@ -35,7 +37,7 @@ Connect to server:
 
 [Instructions follow w screenshots, et.c]
 
-ec2-54-186-215-27.us-west-2.compute.amazonaws.com
+`ec2-54-186-215-27.us-west-2.compute.amazonaws.com`
 
 
 before we send them off to be painted by the AI 
