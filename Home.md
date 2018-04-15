@@ -1,10 +1,10 @@
 # Welcome to Visual Strategies for Neural Artistic Style Transfer
 
 Requirements:
-Laptop running Windows or MacOS
-Image capture device (camera, phone, webcam)
-Image editing application (can be on your laptop, or your phone)
-[SUGGESTED] Have participants bring in some sample images 
+* Laptop running Windows or MacOS
+* Image capture device (camera, phone, webcam)
+* Image editing application (can be on your laptop, or your phone)
+* [SUGGESTED] Have participants bring in some sample images 
 
 Neural-style is a computationally intensive process. The because the computer builds images progressively, building pixel by pixel until an image has been resolved to our satisfaction. In order to create images rapidly, we throw as much hardware at the problem as we can. The AI for this workshop, runs on an Amazon EC2 GPU server.
 
