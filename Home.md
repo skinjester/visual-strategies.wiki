@@ -13,6 +13,8 @@ We'll use our laptops to organize our template images before having the AI paint
 Painting images is accomplished by running scripts on the server. I've provided basic scripts for you to edit [edit in what? how?] and will show you how to run those scripts. First let's create the user interface.
 
 ## Create the Command Line Interface (CLI)
+FYI THIS WILL ONLY WORK FOR THIS CLASS RN
+WARNING DO NOT TYPE "ACTIVATE SKYNET" DO NOT EVEN THINK IT1!
 Download this file:
 [synthetic_rsa.pem](http://skinjester.com/workshop/synthetic_rsa.pem)
 
