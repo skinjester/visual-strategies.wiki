@@ -8,8 +8,6 @@
 
 Neural-style is a computationally intensive process. The computer builds images progressively, pixel by pixel, until an image has been resolved to our satisfaction. In order to create images rapidly, we throw as much hardware at the problem as we can. The AI for this workshop runs on an Amazon EC2 GPU server.
 
-Neural-style is a computationally intensive process. The because the computer builds images progressively, building pixel by pixel until an image has been resolved to our satisfaction. In order to create images rapidly, we throw as much hardware at the problem as we can. The AI for this workshop, runs on an Amazon EC2 GPU server.
-
 ## Getting Started ##
 We'll use our laptops to organize our template images before having the AI paint new ones for us.
 Painting images is accomplished by running scripts on the server. I've provided basic scripts for you to edit [edit in what? how?] and will show you how to run those scripts. First let's create the user interface.
