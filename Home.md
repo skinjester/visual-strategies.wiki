@@ -1,1 +1,2 @@
-Welcome to the visual-strategies wiki!
+# Visual Strategies for Neural Artistic Style Transfer
+## Welcome to the workshop
