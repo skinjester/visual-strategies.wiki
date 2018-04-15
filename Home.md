@@ -1,3 +1,4 @@
-# Visual Strategies for Neural Artistic Style Transfer
-## Welcome to the workshop
+# Welcome to Visual Strategies for Neural Artistic Style Transfer
+
 ## Setup
+Each participant is assigned 2 GPU's in 
