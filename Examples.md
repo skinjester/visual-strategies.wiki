@@ -7,3 +7,6 @@ The Starry Night image looks OK, but we can go deeper.
 3. img [styled w cropped detail] style=01-starry-02.jpg
 4. img [styled w rotated detail] style=01-starry-03.jpg
 4. img [styled w processed detail] style=01-starry-04.jpg
+
+![01-starry](https://github.com/skinjester/visual-strategies/blob/master/01-starry-01.jpg)
+![](https://github.com/skinjester/visual-strategies/blob/master/01-starry-02.jpg)
