@@ -22,10 +22,13 @@ Save this file to your home directory (the one with your name on Mac):
 [synthetic_rsa.pem](http://skinjester.com/workshop/synthetic_rsa.pem)
 
 ![](https://github.com/skinjester/visual-strategies/blob/master/screen1.png)
+![](https://github.com/skinjester/visual-strategies/blob/master/screen2.png)
 
 Open a Terminal window and paste this in:
 
 `chmod 400 synthetic_rsa.pem`
+
+![](https://github.com/skinjester/visual-strategies/blob/master/screen3.png)
 
 Hit "enter"/"return".
 
@@ -34,6 +37,8 @@ Then paste this in:
 `ssh -i "synthetic_rsa.pem" ubuntu@ec2-35-165-117-80.us-west-2.compute.amazonaws.com`
 
 Some stuff should appear immediately and your terminal should look like this:
+
+![](https://github.com/skinjester/visual-strategies/blob/master/screen4.png)
 
 The CLI is used to execute rendering scripts on the server.
 
@@ -49,9 +54,14 @@ Paste this in the "Server" field:
 
 `ec2-35-165-117-80.us-west-2.compute.amazonaws.com`
 
+![](https://github.com/skinjester/visual-strategies/blob/master/screen6.png)
+
 In the "Username" field, enter the username from your card handout.
 
 Forklift should now look like this:
+
+![](https://github.com/skinjester/visual-strategies/blob/master/screen7.png)
+
  
 ~~## Setup~~
 ~~[TO-DO] Each participant is assigned a username on arrival. Each EC2 server hosts 4-8 users. That's not setup yet, so I need to describe access for the root user~~
