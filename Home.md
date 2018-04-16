@@ -38,15 +38,18 @@ The CLI is used to execute rendering scripts on the server.
 
 
 ## Create the Graphical User Interface (GUI)
-The GUI is used to copy files to and from the server. The type of files we'll be transferring are text files (our rendering scripts) and images
+The GUI is used to copy files to and from the server. The type of files we'll be transferring are text files (our rendering scripts) and images.
 
-Connect to server:
+Open Forklift.
 
-[Instructions follow w screenshots, et.c]
+Connect to server (command+K).
+
+Paste this in the "Server" field:
 
 `ec2-35-165-117-80.us-west-2.compute.amazonaws.com`
 
-
+In the "Username" field, enter the username from your card handout.
+ 
 before we send them off to be painted by the AI 
 ## Setup
 [TO-DO] Each participant is assigned a username on arrival. Each EC2 server hosts 4-8 users. That's not setup yet, so I need to describe access for the root user
