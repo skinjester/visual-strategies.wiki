@@ -34,7 +34,7 @@ Then paste this in:
 
 Some stuff should appear immediately and your terminal should look like this:
 
-The CLI is used to execute rendering scripts on the server
+The CLI is used to execute rendering scripts on the server.
 
 
 ## Create the Graphical User Interface (GUI)
