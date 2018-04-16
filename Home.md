@@ -1,5 +1,12 @@
 # Welcome to Visual Strategies for Neural Artistic Style Transfer
 
+## Background ##
+The following steps are based on the steps outlined in [jcjohnson's neural-style repo](https://github.com/jcjohnson/neural-style).
+
+The AI for this workshop runs on an Amazon EC2 GPU server.
+
+This setup is specific to this workshop and will only work for the two hours you're here. Ask me how to replicate this process at home at the end of the workshop if you're interested.
+
 ## Requirements: ##
 * Laptop running Windows or MacOS
 * A camera (phone or laptop camera ok)
@@ -7,9 +14,7 @@
 * Preview, Paint or other image editing software
 * 5-6 sample images 
 
-Neural-style is a computationally intensive process. The computer builds images progressively, pixel by pixel, until an image has been resolved to our satisfaction. In order to create images rapidly, we throw as much hardware at the problem as we can. The AI for this workshop runs on an Amazon EC2 GPU server.
-
-_This setup is specific to this workshop and will only work for the two hours you're here. Ask me how to replicate this process at home at the end of the workshop if you're interested._
+Neural-style is a computationally intensive process. The computer builds images progressively, pixel by pixel, until an image has been resolved to our satisfaction. In order to create images rapidly, we throw as much hardware at the problem as we can. 
 
 ## Getting Started ##
 We'll use our laptops to organize our template images before having the AI paint new ones for us.
