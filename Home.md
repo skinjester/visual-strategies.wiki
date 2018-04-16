@@ -26,7 +26,9 @@ Open a Terminal window and paste this in:
 
 `chmod 400 synthetic_rsa.pem`
 
-Then this:
+Hit "enter"/"return"
+
+Then paste this in:
 
 `ssh -i "synthetic_rsa.pem" ubuntu@ec2-35-165-117-80.us-west-2.compute.amazonaws.com`
 
