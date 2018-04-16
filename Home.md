@@ -22,7 +22,7 @@ Save this file to your home directory (the one with your name on Mac):
 [synthetic_rsa.pem](http://skinjester.com/workshop/synthetic_rsa.pem)
 
 
-Open a Terminal window and type the following (you can copy-paste this):
+Open a Terminal window and paste this in:
 
 `chmod 400 synthetic_rsa.pem`
 
