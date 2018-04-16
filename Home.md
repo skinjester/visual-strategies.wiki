@@ -2,8 +2,9 @@
 
 ## Requirements: ##
 * Laptop running Windows or MacOS
-* Image capture device (camera, phone, webcam)
-* Image editing application (can be on your laptop, or your phone)
+* A camera (phone or laptop camera ok)
+* Forklift (Mac) / Filezilla (Mac or PC)
+* Preview, Paint or other image editing software
 * 5-6 sample images 
 
 Neural-style is a computationally intensive process. The computer builds images progressively, pixel by pixel, until an image has been resolved to our satisfaction. In order to create images rapidly, we throw as much hardware at the problem as we can. The AI for this workshop runs on an Amazon EC2 GPU server.
