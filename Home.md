@@ -58,6 +58,8 @@ Paste this in the "Server" field:
 
 In the "Username" field, enter the username from your card handout.
 
+Hit "Connect".
+
 Forklift should now look like this:
 
 ![](https://github.com/skinjester/visual-strategies/blob/master/screen7.png)
