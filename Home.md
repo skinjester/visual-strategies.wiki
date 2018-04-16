@@ -9,12 +9,13 @@
 
 Neural-style is a computationally intensive process. The computer builds images progressively, pixel by pixel, until an image has been resolved to our satisfaction. In order to create images rapidly, we throw as much hardware at the problem as we can. The AI for this workshop runs on an Amazon EC2 GPU server.
 
+_This setup is specific to this workshop and will only work for the two hours you're here. Ask me how to replicate this process at home at the end of the workshop if you're interested._
+
 ## Getting Started ##
 We'll use our laptops to organize our template images before having the AI paint new ones for us.
 Painting images is accomplished by running scripts on the server. I've provided basic scripts for you to edit [edit in what? how?] and will show you how to run those scripts. First let's create the user interface.
 
 ## Create the Command Line Interface (CLI) ##
-_This step is specific to this workshop and will only work for the two hours you're here. Ask me how to replicate this step at home if you're interested._
 
 Save this file to your home directory (the one with your name on Mac):
 
