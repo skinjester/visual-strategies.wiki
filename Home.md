@@ -23,7 +23,7 @@ Save this file to your home directory (the one with your name on Mac):
 
 ![](https://github.com/skinjester/visual-strategies/blob/master/screen1.png)
 
-![](https://github.com/skinjester/visual-strategies/blob/master/screen2.png)
+![](https://github.com/skinjester/visual-strategies/blob/master/screen2a.png)
 
 Open a Terminal window and paste this in:
 
