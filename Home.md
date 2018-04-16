@@ -53,8 +53,7 @@ In the "Username" field, enter the username from your card handout.
 Forklift should now look like this:
  
 ~~## Setup~~
-[TO-DO] Each participant is assigned a username on arrival. Each EC2 server hosts 4-8 users. That's not setup yet, so I need to describe access for the root user
+~~[TO-DO] Each participant is assigned a username on arrival. Each EC2 server hosts 4-8 users. That's not setup yet, so I need to describe access for the root user~~
 
-Each participant is assigned 2 GPU's on an EC2 server running in the cloud
-Check your group assignement to
+~~Each participant is assigned 2 GPU's on an EC2 server running in the cloud~~
 
