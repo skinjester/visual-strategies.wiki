@@ -66,13 +66,13 @@ Forklift should now look like this:
 ![](https://github.com/skinjester/visual-strategies/blob/master/screen7.png)
 
 How to convey the basic idea how Forklift works:
-2 panels
-one panel shows the files on the server
-one panel shows the files on your computer
-files from your desktop or the Finder can be dragged into either panel
-files can be dragged between panels
-files can be previewed by pressing spacebar
-files can be opened by double clicking on them
+- 2 panels  
+- one panel shows the files on the server  
+- one panel shows the files on your computer  
+- files from your desktop or the Finder can be dragged into either panel  
+- files can be dragged between panels  
+- files can be previewed by pressing spacebar  
+- files can be opened by double clicking on them
  
 ~~## Setup~~
 ~~[TO-DO] Each participant is assigned a username on arrival. Each EC2 server hosts 4-8 users. That's not setup yet, so I need to describe access for the root user~~
