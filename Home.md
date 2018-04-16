@@ -18,7 +18,7 @@ WARNING DO NOT TYPE "ACTIVATE SKYNET" DO NOT EVEN THINK IT1!
 
 Download this file:
 
-`[synthetic_rsa.pem](http://skinjester.com/workshop/synthetic_rsa.pem)`
+[synthetic_rsa.pem](http://skinjester.com/workshop/synthetic_rsa.pem)
 
 
 Open a Terminal window and type the following (you can copy-paste this):
