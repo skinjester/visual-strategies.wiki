@@ -13,9 +13,8 @@ Neural-style is a computationally intensive process. The computer builds images 
 We'll use our laptops to organize our template images before having the AI paint new ones for us.
 Painting images is accomplished by running scripts on the server. I've provided basic scripts for you to edit [edit in what? how?] and will show you how to run those scripts. First let's create the user interface.
 
-## Create the Command Line Interface (CLI)
-FYI THIS WILL ONLY WORK FOR THIS CLASS RN
-WARNING DO NOT TYPE "ACTIVATE SKYNET" DO NOT EVEN THINK IT1!
+## Create the Command Line Interface (CLI) ##
+_This step is specific to this workshop and will only work for the two hours you're here. Ask me how to replicate this step at home if you're interested._
 
 Save this file to your home directory (the one with your name on Mac):
 
@@ -49,8 +48,9 @@ Paste this in the "Server" field:
 `ec2-35-165-117-80.us-west-2.compute.amazonaws.com`
 
 In the "Username" field, enter the username from your card handout.
+
+Forklift should now look like this:
  
-before we send them off to be painted by the AI 
 ## Setup
 [TO-DO] Each participant is assigned a username on arrival. Each EC2 server hosts 4-8 users. That's not setup yet, so I need to describe access for the root user
 
