@@ -26,12 +26,13 @@ Open a Terminal window and paste this in:
 
 `chmod 400 synthetic_rsa.pem`
 
-Hit "enter"/"return"
+Hit "enter"/"return".
 
 Then paste this in:
 
 `ssh -i "synthetic_rsa.pem" ubuntu@ec2-35-165-117-80.us-west-2.compute.amazonaws.com`
 
+Some stuff should appear immediately and your terminal should look like this:
 
 The CLI is used to execute rendering scripts on the server
 
