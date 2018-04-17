@@ -10,16 +10,20 @@
 ## Background ##
 Neural artistic style transfer is a method for repainting images in the style of other images using a neural network. The algorithm is computationally intensive because it must be run about a thousand times to produce a decent picture. The bigger the picture, the longer this takes. In order to create rapidly, we'll run these computations on a remote server. Here you will find instructions how to setup your laptop to connect with this server. After getting set up, we'll be able to transfer image files (JPG, PNG) back and forth and send instructions to the machine to make artworks.
 
-The [neural-style code](https://github.com/jcjohnson/neural-style) was written by Justin Johnson, a PhD student in the Stanford Vision Lab. His work implements ideas described in the foundational paper, A Neural Algorithm of Artistic Style (Gatys, Ecker, Bethge, 1993) The "AI" for this workshop runs on an Amazon EC2 P3 server.
-
-This configuration is specific to this workshop and will only work for the time you're here. Ask me how to replicate this process at home at the end of the workshop if you're interested.
+The [neural-style code](https://github.com/jcjohnson/neural-style) was written by Justin Johnson, a PhD student in the Stanford Vision Lab. His work implements ideas described in the foundational paper, A Neural Algorithm of Artistic Style (Gatys, Ecker, Bethge, 1993) The "AI" for this workshop runs on an Amazon EC2 P3 server. This configuration is specific to this workshop and will only work for the time you're here. Ask me how to replicate this process at home at the end of the workshop if you're interested.
 
 ## Getting Started ##
-We'll use our laptops to organize our template images before having the AI paint new ones for us.
-Painting images is accomplished by running scripts on the server. I've provided basic scripts for you to edit [edit in what? how?] and will show you how to run those scripts. First let's create the user interface.
+The server requires 3 inputs:
+1. A content image - this is the image to be styled
+2. A style image - the neural net takes its stylistic cues from this image 
+3. A rendering script - when executed, this starts the rendering process
+
+Let's configure a workspace on our laptops to connect with the server. There are 2 types of interfaces we'll create. One for transferring files, and the other for running render scripts. By the way, no programming experience is required. I've already written the render scripts, but you will need to edit them to use filenames of your own pictures.
 
 ## Create the Command Line Interface (CLI) ##
+The CLI is used to execute rendering scripts on the server. 
 
+### MacOS ###
 Save this file to your home directory (the one with your name on Mac):
 
 [synthetic_rsa.pem](http://skinjester.com/workshop/synthetic_rsa.pem)
