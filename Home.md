@@ -1,7 +1,11 @@
 # Welcome to Visual Strategies for Neural Artistic Style Transfer
 
 ## Background ##
-The following steps are based on the steps outlined in [jcjohnson's neural-style repo](https://github.com/jcjohnson/neural-style).
+Neural artistic style transfer is a method for repainting images in the style of other images using a neural network. The algorithm is computationally intensive. The computer paints images progressively, pixel by pixel, building images from it's internal representationsThe bigger the image, the longer this takes. In order to create rapidly, we run the computations on a remote server. We'll log in to this server on our laptops and will transfer files and instructions to the machine to make artworks.
+
+The [neural-style code](https://github.com/jcjohnson/neural-style) was written by Justin Johnson, a PhD student in the Stanford Vision Lab. His work implements ideas described in the foundational paper, A Neural Algorithm of Artistic Style (Gatys, Ecker, Bethge, 1993) 
+
+are based on the steps outlined in [jcjohnson's neural-style repo](https://github.com/jcjohnson/neural-style).
 
 The AI for this workshop runs on an Amazon EC2 GPU server.
 
@@ -10,11 +14,10 @@ This setup is specific to this workshop and will only work for the two hours you
 ## Requirements: ##
 * Laptop running Windows or MacOS
 * A camera (phone or laptop camera ok)
-* Forklift (Mac) / Filezilla (Mac or PC)
-* Preview, Paint or other image editing software
+* Image editing software (any suitable application you are comfortable with, mobile apps are also fine)
 * 5-6 sample images 
 
-Neural-style is a computationally intensive process. The computer builds images progressively, pixel by pixel, until an image has been resolved to our satisfaction. In order to create images rapidly, we throw as much hardware at the problem as we can. 
+
 
 ## Getting Started ##
 We'll use our laptops to organize our template images before having the AI paint new ones for us.
