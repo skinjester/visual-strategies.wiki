@@ -16,9 +16,9 @@ The [neural-style code](https://github.com/jcjohnson/neural-style) was written b
 The server needs 3 inputs before it can paint:
 1. A content image - this is the image to be styled
 2. A style image - the neural net takes its stylistic cues from this image 
-3. A rendering script - when executed, this starts the rendering process
+3. A render script - when executed, this starts the rendering process
 
-Let's configure a workspace on our laptops to connect with the server. There are 2 types of interfaces we'll create. One for transferring files, and the other for running render scripts. By the way, no programming experience is required. I've already written the render scripts, but you will need to edit them to use filenames of your own pictures.
+Let's configure a workspace on our laptops to connect with the server. We'll need a way to transfer files, and we also need a way to run scripts. By the way, no programming experience is required. I've already written the render scripts, but you will need to edit them to use filenames of your own pictures.
 
 ## Create the Command Line Interface (CLI) ##
 The CLI is used to execute rendering scripts on the server. 
