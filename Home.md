@@ -13,7 +13,7 @@ Neural artistic style transfer is a method for repainting images in the style of
 The [neural-style code](https://github.com/jcjohnson/neural-style) was written by Justin Johnson, a PhD student in the Stanford Vision Lab. His work implements ideas described in the foundational paper, [A Neural Algorithm of Artistic Style](https://arxiv.org/abs/1508.06576) (Gatys, Ecker, Bethge, 1993). The "AI" for this workshop runs on an Amazon EC2 P3 server. This configuration is specific to this workshop and will only work for the time you're here. Ask me how to replicate this process at home if you're interested.
 
 ## Getting Started ##
-The server requires 3 inputs:
+The server needs 3 inputs before it can paint:
 1. A content image - this is the image to be styled
 2. A style image - the neural net takes its stylistic cues from this image 
 3. A rendering script - when executed, this starts the rendering process
