@@ -11,18 +11,17 @@ Right click on the link below and choose _Save link as..._
 Save the PuTTY installer to the **Desktop**  
 Right click on the link below and again choose _Save link as..._   
 [putty-64bit-0.70-installer.msi](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)  
-(via chiark.greenend.org.uk)
 
 ### Step 3. Download FileZilla (a free and open-source FTP application)  
 Save the FileZilla installer to the **Desktop**  
 Right click on the link below and choose _Save link as..._   
 [FileZilla_3.32.0_win64-setup.exe](https://dl2.cdn.filezilla-project.org/client/FileZilla_3.32.0_win64-setup.exe)  
-(via filezilla-project.org)
+
+### Step 4. Install PuTTY
+### Step 5. Configure PuTTY to connect with our graphics server
+### Step 6. Connect to EC2 server with PuTTY  
 
 
-### Install PuTTY
-4. Configure PuTTY to connect with EC2 server
-5. Connect to EC2 server with PuTTY
 6. Download Filezilla
 7. Install Filezilla
 8. Configure Filezilla to connect with EC2 server
