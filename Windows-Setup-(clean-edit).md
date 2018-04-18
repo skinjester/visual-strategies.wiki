@@ -16,8 +16,7 @@ To connect with the server we will download, install and configure:
 1. Right click on the link below and choose _Save link as..._   
 [FileZilla_3.32.0_win64-setup.exe](https://dl2.cdn.filezilla-project.org/client/FileZilla_3.32.0_win64-setup.exe)  
 
-## Install the software  
-**Install PuTTY**  
+## Install PuTTY  
 1. Double-click on the PuTTY installer to launch it.
 2. Click through the installation prompts to accept the default options.
 3. When Windows asks "Do you want to allow this app to make changes to your PC?", choose **Yes**  
@@ -44,7 +43,9 @@ You are now connected to the server. The configuration window is replaced by a U
 
 A short readout displays in the command line. Congratulations!
 
-**Install FileZilla**
+---
+
+**Install FileZilla**  
 abc
 1. abc
 2. abc
