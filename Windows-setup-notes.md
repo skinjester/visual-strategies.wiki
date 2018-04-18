@@ -5,7 +5,7 @@ Right click on the link below and choose _Save link as..._
 [synthetic_rsa.ppk](http://skinjester.com/workshop/synthetic_rsa.ppk) 
 
 <img src="https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png"/>
-<img src="https://github.com/skinjester/visual-strategies/blob/master/save-to-desktop-putty.png"/>
+<img src="https://github.com/skinjester/visual-strategies/blob/master/save-to-desktop-dialog.png"/>
 
 ### Step 2. Download PuTTY (a free and open-source terminal emulator)  
 Save the PuTTY installer to the Desktop  
