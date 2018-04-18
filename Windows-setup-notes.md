@@ -35,18 +35,25 @@ Double-click on the PuTTY installer to launch it, and click through the prompts 
 <img src="https://github.com/skinjester/visual-strategies/blob/master/putty-4.png" />
 <img src="https://github.com/skinjester/visual-strategies/blob/master/putty-5.png" />
 
-### Step 5. Configure PuTTY to connect with our graphics server
-Now that PuTTY has been installed, locate the software on your computer by clicking on the Start Menu and scrolling through the list of programs until you find the Putty folder (this listing is usually alphabetical.)
+## Step 5. Configure PuTTY to connect with our graphics server
+**Locate the software on your computer ** 
+Click on the Start Menu and scroll through the list of programs until you find the Putty folder (this listing is usually alphabetical.)
 
 <img src="https://github.com/skinjester/visual-strategies/blob/master/windows-start-putty.png" /><br>
 
 Expand the folder, and click on the icon labeled "PuTTY"
 
-<img src="https://github.com/skinjester/visual-strategies/blob/master/windows-start-putty-2.png" />  
+<img src="https://github.com/skinjester/visual-strategies/blob/master/windows-start-putty-2.png" /><br> 
 
+When PuTTY launches, you will see the configuration dialog
+
+<img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-1.png" />  
 
 
 ### Step 6. Connect to EC2 server with PuTTY  
+Copy the name of the server:  
+ec2-35-167-188-17.us-west-2.compute.amazonaws.com
+
 
 
 6. Download Filezilla
