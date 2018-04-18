@@ -64,7 +64,18 @@ Under **Connection type,** select SSH
 The dialog should look like this:  
 
 In the Category pane on the left, expand **Connection,** expand **SSH,** and then choose** Auth.** Complete the following:
-Choose **Browse.** then navigate to the Desktop and select the server key you previously downloaded, named synthetic_rsa.ppk
+Choose **Browse.** then navigate to the Desktop and select the server key you previously downloaded, named synthetic_rsa.ppk and choose **Open**
+
+To save this configuration, in the Category pane on the left, choose **Session**. Enter a name for this configuration in **Saved Sessions**, and then choose **Save**
+
+Now choose Open (at the bottom of the dialog) to connect with the server.  
+
+Because this is the first time you have connected to this server, PuTTY displays a security alert that asks whether you trust the host you are connecting to. Choose **Yes.**
+
+You will now be connected to the server. The configuration window is replaced by a UNIX command line.  
+
+To verify that everything is working, type the following into the command line:  
+`nvidia-smi`
 
 
 6. Download Filezilla
