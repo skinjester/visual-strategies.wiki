@@ -1,7 +1,19 @@
-# Summary of this tutorial
-1. Download the access key
-2. Download PuTTY
-3. Install PuTTY
+## Summary of this tutorial
+### Step 1. Download the server access key  
+Save this file to the desktop by right clicking on the link below and choosing _Save link as..._  
+[synthetic_rsa.ppk](http://skinjester.com/workshop/synthetic_rsa.ppk)  
+
+
+### Step 2. Download PuTTY 
+[putty-64bit-0.70-installer.msi](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)  
+(via chiark.greenend.org.uk)
+
+### Step 3. Download Filezilla  
+[FileZilla_3.32.0_win64-setup.exe](https://dl2.cdn.filezilla-project.org/client/FileZilla_3.32.0_win64-setup.exe)  
+(via filezilla-project.org)
+
+
+### Install PuTTY
 4. Configure PuTTY to connect with EC2 server
 5. Connect to EC2 server with PuTTY
 6. Download Filezilla
