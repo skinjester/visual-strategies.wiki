@@ -1,6 +1,6 @@
 ## Summary of this tutorial
 ### Step 1. Download the server access key  
-Save the server access key to the **Desktop**  
+Save the server access key to the Desktop  
 Right click on the link below and choose _Save link as..._   
 [synthetic_rsa.ppk](http://skinjester.com/workshop/synthetic_rsa.ppk) 
 
@@ -8,7 +8,7 @@ Right click on the link below and choose _Save link as..._
 <img src="https://github.com/skinjester/visual-strategies/blob/master/save-to-desktop-putty.png"/>
 
 ### Step 2. Download PuTTY (a free and open-source terminal emulator)  
-Save the PuTTY installer to the **Desktop**  
+Save the PuTTY installer to the Desktop  
 Right click on the link below and again choose _Save link as..._   
 [putty-64bit-0.70-installer.msi](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)
 
