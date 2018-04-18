@@ -3,7 +3,7 @@
 Save this file to the desktop by right clicking on the link below and choosing _Save link as..._  
 [synthetic_rsa.ppk](http://skinjester.com/workshop/synthetic_rsa.ppk)  
 
-[](https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png)
+![](https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png)
 
 ### Step 2. Download PuTTY 
 [putty-64bit-0.70-installer.msi](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)  
