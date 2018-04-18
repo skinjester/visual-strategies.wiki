@@ -8,6 +8,7 @@ Save the server access key to the Desktop by right clicking on the link below an
 
 
 ### Step 2. Download PuTTY 
+Save the server access key to the Desktop by right clicking on the link below and choosing _Save link as..._   
 [putty-64bit-0.70-installer.msi](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)  
 (via chiark.greenend.org.uk)
 
