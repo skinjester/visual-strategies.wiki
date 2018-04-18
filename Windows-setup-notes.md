@@ -5,6 +5,11 @@ Save the server access key to the desktop by right clicking on the link below an
 
 <img src="https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png"/><img src="https://github.com/skinjester/visual-strategies/blob/master/save-to-desktop-putty.png"/>
 
+| a | b |
+| --- | --- |
+| Save the server access key to the desktop by right clicking on the link below and choosing _Save link as..._   
+[synthetic_rsa.ppk](http://skinjester.com/workshop/synthetic_rsa.ppk) s | <img src="https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png"/><img src="https://github.com/skinjester/visual-strategies/blob/master/save-to-desktop-putty.png"/> |
+
 
 ### Step 2. Download PuTTY 
 [putty-64bit-0.70-installer.msi](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)  
