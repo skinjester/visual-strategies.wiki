@@ -2,7 +2,7 @@
 ### Step 1. Download the server access key  
 Save this file to the desktop by right clicking on the link below and choosing _Save link as..._  
 [synthetic_rsa.ppk](http://skinjester.com/workshop/synthetic_rsa.ppk)  
-![](visual-strategies/Snag_4af74f47.png)
+![Save Key As](visual-strategies/Snag_4af74f47.png)
 
 ### Step 2. Download PuTTY 
 [putty-64bit-0.70-installer.msi](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)  
