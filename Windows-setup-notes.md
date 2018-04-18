@@ -3,6 +3,7 @@
 Save this file to the desktop by right clicking on the link below and choosing _Save link as..._  
 [synthetic_rsa.ppk](http://skinjester.com/workshop/synthetic_rsa.ppk) 
 
+![save as](https://github.com/skinjester/visual-strategies/blob/master/putty-save-as.png)
 
 
 ### Step 2. Download PuTTY 
