@@ -36,6 +36,13 @@ Double-click on the PuTTY installer to launch it, and click through the prompts 
 <img src="https://github.com/skinjester/visual-strategies/blob/master/putty-5.png" />
 
 ### Step 5. Configure PuTTY to connect with our graphics server
+Now that PuTTY has been installed, locate the software on your computer by clicking on the Start Menu and scrolling through the list of programs until you find it. This listing is usually alphabetical.
+
+<img src="https://github.com/skinjester/visual-strategies/blob/master/windows-start-putty.png" />
+
+
+
+
 ### Step 6. Connect to EC2 server with PuTTY  
 
 
