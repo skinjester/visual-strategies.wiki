@@ -1,7 +1,7 @@
 # Download the software
 ## Step 1. Download the server access key  
 Save the server access key to the Desktop:  
-- Right click on the link below and choose _Save link as..._   
+Right click on the link below and choose _Save link as..._   
 [synthetic_rsa.ppk](http://skinjester.com/workshop/synthetic_rsa.ppk) 
 
 <img src="https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png"/>
@@ -9,7 +9,7 @@ Save the server access key to the Desktop:
 
 ## Step 2. Download PuTTY (a free and open-source terminal emulator)  
 Save the PuTTY installer to the Desktop:  
-- Right click on the link below and again choose _Save link as..._   
+Right click on the link below and again choose _Save link as..._   
 [putty-64bit-0.70-installer.msi](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)
 
 When the download is complete, the installer will appear on your Desktop  
@@ -18,7 +18,7 @@ When the download is complete, the installer will appear on your Desktop
  
 ## Step 3. Download FileZilla (a free and open-source FTP application)  
 Save the FileZilla installer to the Desktop:   
-- Right click on the link below and choose _Save link as..._   
+Right click on the link below and choose _Save link as..._   
 [FileZilla_3.32.0_win64-setup.exe](https://dl2.cdn.filezilla-project.org/client/FileZilla_3.32.0_win64-setup.exe)  
 
 When the download is complete, the installer will appear on your Desktop  
