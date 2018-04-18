@@ -44,12 +44,10 @@ You are now connected to the server. The configuration window is replaced by a U
 A short readout displays in the command line. Congratulations!
 
 ## Install FileZilla  
-abc
 1. abc
 2. abc
 
 **Configure FileZilla**  
-abc
 1. abc
 2. abc
 
