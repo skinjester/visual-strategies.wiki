@@ -8,8 +8,7 @@ Save the server access key to the desktop by right clicking on the link below an
 | a | b |
 | --- | --- |
 | Save the server access key to the desktop by right clicking on the link below and choosing _Save link as..._ 
- 
-[synthetic_rsa.ppk](http://skinjester.com/workshop/synthetic_rsa.ppk) s | <img src="https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png"/><img src="https://github.com/skinjester/visual-strategies/blob/master/save-to-desktop-putty.png"/> |
+ [synthetic_rsa.ppk](http://skinjester.com/workshop/synthetic_rsa.ppk) s | <img src="https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png"/><img src="https://github.com/skinjester/visual-strategies/blob/master/save-to-desktop-putty.png"/> |
 
 
 ### Step 2. Download PuTTY 
