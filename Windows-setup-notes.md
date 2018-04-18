@@ -36,8 +36,7 @@ Double-click on the PuTTY installer to launch it, and click through the prompts 
 <img src="https://github.com/skinjester/visual-strategies/blob/master/putty-5.png" />
 
 ## Step 5. Configure PuTTY to connect with our graphics server
-**Locate the software on your computer ** 
-Click on the Start Menu and scroll through the list of programs until you find the Putty folder (this listing is usually alphabetical.)
+Locate the software on your computer. Click on the Start Menu and scroll through the list of programs until you find the Putty folder (this listing is usually alphabetical.)
 
 <img src="https://github.com/skinjester/visual-strategies/blob/master/windows-start-putty.png" /><br>
 
