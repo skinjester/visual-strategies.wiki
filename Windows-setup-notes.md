@@ -27,9 +27,13 @@ When the download is complete, the installer will appear on your Desktop
 
 # Install the software  
 ## Step 4. Install PuTTY  
-Double-click on the PuTTY installer to launch it, and accept the default options for installation.
+Double-click on the PuTTY installer to launch it, and click through the prompts to accept the default options for installation. When Windows asks "Do you want to allow this app to make changes to your PC?", choose **Yes**
 
-
+<img src="https://github.com/skinjester/visual-strategies/blob/master/putty-1.png" />
+<img src="https://github.com/skinjester/visual-strategies/blob/master/putty-2.png" />
+<img src="https://github.com/skinjester/visual-strategies/blob/master/putty-3.png" />
+<img src="https://github.com/skinjester/visual-strategies/blob/master/putty-4.png" />
+<img src="https://github.com/skinjester/visual-strategies/blob/master/putty-5.png" />
 
 ### Step 5. Configure PuTTY to connect with our graphics server
 ### Step 6. Connect to EC2 server with PuTTY  
