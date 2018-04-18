@@ -12,8 +12,7 @@ Save the PuTTY installer to the Desktop:
 Right click on the link below and again choose _Save link as..._   
 [putty-64bit-0.70-installer.msi](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)
 
-When the download is complete, this icon will appear on your Desktop
-
+When the download is complete, the icon will appear on your Desktop
 <img src="https://github.com/skinjester/visual-strategies/blob/master/putty-icon.png" />
  
 ### Step 3. Download FileZilla (a free and open-source FTP application)  
