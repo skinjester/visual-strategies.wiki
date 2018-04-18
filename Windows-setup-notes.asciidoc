@@ -7,6 +7,12 @@ Solarized dark             |  Solarized Ocean
 :-------------------------:|:-------------------------:
 ![](https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png)  |  ![](https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png)
 
+<p float="left">
+  <img src="https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png" width="100" />
+  <img src="https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png" width="100" /> 
+  <img src="https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png" width="100" />
+</p>
+
 ### Step 2. Download PuTTY 
 [putty-64bit-0.70-installer.msi](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)  
 (via chiark.greenend.org.uk)
