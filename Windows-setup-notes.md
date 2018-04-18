@@ -51,8 +51,20 @@ When PuTTY launches, you will see the configuration dialog
 
 ### Step 6. Connect to EC2 server with PuTTY  
 Copy the name of the server:  
-ec2-35-167-188-17.us-west-2.compute.amazonaws.com
+ec2-35-167-188-17.us-west-2.compute.amazonaws.com  
 
+
+In the Category pane on the left, choose Session and complete the following fields:  
+For **Host Name**, enter ubuntu@ec2-35-167-188-17.us-west-2.compute.amazonaws.com (copy this and paste it into the text field)  
+
+Ensure that **Port** is 22  
+
+Under **Connection type,** select SSH  
+
+The dialog should look like this:  
+
+In the Category pane on the left, expand **Connection,** expand **SSH,** and then choose** Auth.** Complete the following:
+Choose **Browse.** then navigate to the Desktop and select the server key you previously downloaded, named synthetic_rsa.ppk
 
 
 6. Download Filezilla
