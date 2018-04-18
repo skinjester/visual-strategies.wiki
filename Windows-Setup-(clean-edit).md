@@ -31,6 +31,14 @@ To connect with the server we will download, install and configure:
 (copy this and paste it into the text field)
     - **Port:** `22` 
     - **Connection type:** `SSH`  
-5. In the Category pane on the left, expand **Connection,** expand **SSH,** and then choose** Auth.** Complete the following:
-    - Choose **Browse.** then navigate to the Desktop and select the server key you previously downloaded (named synthetic_rsa.ppk)
-    - **Open** it.  
+5. In the Category pane on the left, expand **Connection,** expand **SSH,** then select **Auth.** and complete the following fields:
+    - Under Authetication Parameters (on the right) select **Browse.**
+    - A file requester dialog opens
+    - Navigate to the Desktop and double-click the server key you previously downloaded (synthetic_rsa.ppk)
+6. Select the **Open** button at the bottom of the PuTTY window to connect with the server
+7. Because this is the first time you have connected to this server, PuTTY displays a security alert that asks whether you trust the host you are connecting to. Choose **Yes.** 
+
+You are now connected to the server. The configuration window is replaced by a UNIX command line. To verify that everything is working, type the following into the command line: 
+`nvidia-smi`  
+
+A short readout displays in the command line. Congratulations! You are now running UNIX remotely on a supercomputer somewhere in the cloud.
