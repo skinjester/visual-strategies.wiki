@@ -49,28 +49,21 @@ When PuTTY launches, you will see the configuration dialog:
 <img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-1.png" /><br><br> 
 
 
-### Step 6. Connect to EC2 server with PuTTY  
+## Step 6. Connect to EC2 server with PuTTY  
 In the Category pane on the left, choose **Session** and complete the following fields:  
 1. For **Host Name**, enter `ubuntu@ec2-35-167-188-17.us-west-2.compute.amazonaws.com` (copy this and paste it into the text field)  
 2. Ensure that **Port** is 22
 3. Under **Connection type,** select SSH  
 
-The dialog should now look like this:  
 <img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-2.png" /><br> 
 
 In the Category pane on the left, expand **Connection,** expand **SSH,** and then choose** Auth.** Complete the following:
 1. Choose **Browse.** then navigate to the Desktop and select the server key you previously downloaded (named synthetic_rsa.ppk)
-2. **Open** it.
+2. **Open** it.  
 
-The dialog should now look like this:  
 <img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-3.png" /><br> 
 
-To save this configuration, in the Category pane on the left, choose **Session** again.
-1. Enter a name for this configuration in **Saved Sessions** and **Save** it  
-
-<img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-4.png" /><br> 
-
-Now choose Open (at the bottom of the dialog) to connect with the server. 
+Now choose **Open** (at the bottom of the dialog) to connect with the server. 
 
 <img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-5.png" /><br>  
 
@@ -87,61 +80,11 @@ To verify that everything is working, type the following into the command line:
 
 If everything is OK you will see a short readout scroll past the command line. Congratulations! You are now running UNIX remotely on a supercomputer somewhere in the cloud.
 
+## Step 7. Install Filezilla
 
-6. Download Filezilla
-7. Install Filezilla
-8. Configure Filezilla to connect with EC2 server
-9. Connect to EC2 server with Filezilla
+## Step 8. Configure FileZilla
 
 questions:
-1. where do I find access key?
-2. where do I find PuTTY?
-3. where do I find Filezilla?
 4. what do I do after I connect to EC2 server with Filezilla?
     1. look through the filesystem
     2. drag and drop a file to the filesystem (what file? where?)
-5. what do I do after I connect to EC2 server with PuTTY
-    1. list the file directory
-    1. run a sample script to build confidence by doing
-
-
-**Get PuTTY**
-To create a command line interface we will need to download PuTTY:  
-[PuTTY](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)
-
-**Get the ID of the instance**  
-
-
-
-
-
-### Step 4. Install PuTTY
-### Step 5. Configure PuTTY to connect with our graphics server
-### Step 6. Connect to EC2 server with PuTTY  
-
-
-6. Download Filezilla
-7. Install Filezilla
-8. Configure Filezilla to connect with EC2 server
-9. Connect to EC2 server with Filezilla
-
-questions:
-1. where do I find access key?
-2. where do I find PuTTY?
-3. where do I find Filezilla?
-4. what do I do after I connect to EC2 server with Filezilla?
-    1. look through the filesystem
-    2. drag and drop a file to the filesystem (what file? where?)
-5. what do I do after I connect to EC2 server with PuTTY
-    1. list the file directory
-    1. run a sample script to build confidence by doing
-
-
-**Get PuTTY**
-To create a command line interface we will need to download PuTTY:  
-[PuTTY](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)
-
-**Get the ID of the instance**  
-
-
-
