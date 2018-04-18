@@ -43,9 +43,7 @@ You are now connected to the server. The configuration window is replaced by a U
 
 A short readout displays in the command line. Congratulations!
 
----
-
-##Install FileZilla
+## Install FileZilla  
 abc
 1. abc
 2. abc
