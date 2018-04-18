@@ -66,14 +66,21 @@ The dialog should now look like this:
 <img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-3.png" /><br> 
 
 To save this configuration, in the Category pane on the left, choose **Session** again.
-1. Enter a name for this configuration in **Saved Sessions** like this:
+1. Enter a name for this configuration in **Saved Sessions** and **Save** it  
+
 <img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-4.png" /><br> 
 
-Now choose Open (at the bottom of the dialog) to connect with the server.  
+Now choose Open (at the bottom of the dialog) to connect with the server. 
 
-Because this is the first time you have connected to this server, PuTTY displays a security alert that asks whether you trust the host you are connecting to. Choose **Yes.**
+<img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-5.png" /><br>  
 
-You will now be connected to the server. The configuration window is replaced by a UNIX command line.  
+Because this is the first time you have connected to this server, PuTTY displays a security alert that asks whether you trust the host you are connecting to. Choose **Yes.**  
+
+<img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-6.png" /><br> 
+
+You are now connected to the server. The configuration window is replaced by a UNIX command line. 
+
+<img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-6.png" /><br>  
 
 To verify that everything is working, type the following into the command line:  
 `nvidia-smi`  
