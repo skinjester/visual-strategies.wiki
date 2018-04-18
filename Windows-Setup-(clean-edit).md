@@ -39,6 +39,21 @@ To connect with the server we will download, install and configure:
 7. Because this is the first time you have connected to this server, PuTTY displays a security alert that asks whether you trust the host you are connecting to. Choose **Yes.** 
 
 You are now connected to the server. The configuration window is replaced by a UNIX command line. To verify that everything is working, type the following into the command line: 
+
 `nvidia-smi`  
 
-A short readout displays in the command line. Congratulations! You are now running UNIX remotely on a supercomputer somewhere in the cloud.
+A short readout displays in the command line. Congratulations!
+
+**Install FileZilla**
+abc
+1. abc
+2. abc
+
+**Configure FileZilla**  
+abc
+1. abc
+2. abc
+
+
+
+
