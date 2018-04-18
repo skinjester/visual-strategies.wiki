@@ -41,10 +41,12 @@ Locate the software on your computer. Click on the Start Menu and scroll through
 <img src="https://github.com/skinjester/visual-strategies/blob/master/windows-start-putty.png" /><br>
 
 Expand the folder, and click on the icon labeled "PuTTY":  
+
 <img src="https://github.com/skinjester/visual-strategies/blob/master/windows-start-putty-2.png" /><br> 
 
 When PuTTY launches, you will see the configuration dialog:  
-<img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-1.png" />  
+
+<img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-1.png" /><br><br> 
 
 
 ### Step 6. Connect to EC2 server with PuTTY  
