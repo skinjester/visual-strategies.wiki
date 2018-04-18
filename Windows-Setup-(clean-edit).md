@@ -20,4 +20,12 @@ To connect with the server we will download, install and configure:
 **Install PuTTY**  
 1. Double-click on the PuTTY installer to launch it.
 2. Click through the installation prompts to accept the default options.
-3. When Windows asks "Do you want to allow this app to make changes to your PC?", choose **Yes**
+3. When Windows asks "Do you want to allow this app to make changes to your PC?", choose **Yes**  
+
+## Configure PuTTY to connect with the server
+1. Locate the application on your computer. Click on the Start Menu and scroll through the list of programs until you find the Putty folder (this listing is usually alphabetical.)
+2. Expand the folder, and click on the icon labeled "PuTTY" 
+3. When PuTTY launches, the configuration dialog appears
+4. In the Category pane on the left, choose **Session** and complete the following fields: 
+    - For **Host Name**, enter `ubuntu@ec2-35-167-188-17.us-west-2.compute.amazonaws.com`  
+(copy this and paste it into the text field)
