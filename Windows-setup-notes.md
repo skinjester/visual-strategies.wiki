@@ -75,7 +75,9 @@ Because this is the first time you have connected to this server, PuTTY displays
 You will now be connected to the server. The configuration window is replaced by a UNIX command line.  
 
 To verify that everything is working, type the following into the command line:  
-`nvidia-smi`
+`nvidia-smi`  
+
+If everything is OK you will see a short readout scroll past the command line. Congratulations! You are now running UNIX remotely on a supercomputer somewhere in the cloud.
 
 
 6. Download Filezilla
