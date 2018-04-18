@@ -1,4 +1,4 @@
-Summary of this tutorial:
+# Summary of this tutorial
 1. Download the access key
 2. Download PuTTY
 3. Install PuTTY
