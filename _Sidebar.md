@@ -13,5 +13,5 @@
 
 -----
 
-Gary Boodhoo, info@deepdreamvisionquest.com<br>
+Gary Boodhoo, info@deepdreamvisionquest.com<br><br>
 Follow me on Instagram @deepdreamvisionquest 
