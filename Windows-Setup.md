@@ -66,8 +66,10 @@ To connect with the server we will download, install and configure:
     - **Host:** `ec2-35-167-188-17.us-west-2.compute.amazonaws.com` (copy this and paste into the field)
     - **Protocol:** SFTP
     - **Logon Type:** Normal
-    - **User:** ubuntu
+    - **User:** `ubuntu`
     - **Password:** clear the default value so that this field is empty<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-site-manager.png" vspace="16"/>  
+8. Click the **Connect** button
+9. Click **OK** in the security alert FileZilla raises when you first connect<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-unknown-host.png" vspace="16"/>
 
 
 
