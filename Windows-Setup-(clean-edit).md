@@ -35,10 +35,10 @@ To connect with the server we will download, install and configure:
     - **Port:** `22` 
     - **Connection type:** `SSH`<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-a.png" vspace="16"/>
  
-5. In the Category pane on the left, expand **Connection,** expand **SSH,** then select **Auth.** and complete the following fields:
-    - Under Authetication Parameters (on the right) select **Browse.**
-    - A file requester dialog opens
-    - Navigate to the Desktop and double-click the server key you previously downloaded (synthetic_rsa.ppk)
+5. In left panel, select **Connection,** then **SSH,** then **Auth** and complete the following fields:
+    - **Authetication Parameters:** click on the **Browse** button
+    - A file dialog opens
+        - Navigate to the Desktop and double-click the server key you previously downloaded (synthetic_rsa.ppk)
 6. Select the **Open** button at the bottom of the PuTTY window to connect with the server
 7. Because this is the first time you have connected to this server, PuTTY displays a security alert that asks whether you trust the host you are connecting to. Choose **Yes.** 
 
