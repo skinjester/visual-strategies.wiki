@@ -4,11 +4,10 @@ To connect with the server we will download, install and configure:
 - **PuTTY,** an open source terminal emulator. This provides a command prompt to the server which lets you start, stop and monitor the image rendering process. 
 - **FileZilla,** an open source file transfer application. This provides a drag and drop interface for transferring files between the server and your laptop. 
 
-
 ## Download the software  
-![My Unicorn](https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png)
 
 **Save the server access key to the Desktop:**  
+<img src="https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png"/>
 1. Right click on the link below and choose _Save link as..._:  
 [synthetic_rsa.ppk](http://skinjester.com/workshop/synthetic_rsa.ppk)   
  
