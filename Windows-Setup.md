@@ -43,7 +43,7 @@ To connect with the server we will download, install and configure:
 1. Click on the **Open** button at the bottom of the PuTTY window
 2. Click **Yes** in the security alert PuTTY displays<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-security-alert.png" vspace="16"/>
 
-3. You are now connected to the server. The configuration window is replaced by a UNIX command line.<br><img src="https://github.com/skinjester/visual-strategies/blob/master/cli-1.png" vspace="16"/>
+3. You have connected to the server. The configuration window is replaced by a UNIX command line.<br><img src="https://github.com/skinjester/visual-strategies/blob/master/cli-1.png" vspace="16"/>
 
 ## Install FileZilla  
 1. Find the FileZilla installer on the desktop and launch it<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-icon.png" vspace="16"/> 
@@ -71,7 +71,4 @@ To connect with the server we will download, install and configure:
 8. Click the **Connect** button
 9. Click **OK** in the security alert FileZilla raises when you first connect<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-unknown-host.png" vspace="16"/>
 
-
-
-
-
+10. You have connected to the server.
