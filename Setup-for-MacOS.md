@@ -25,7 +25,7 @@ To connect with the server we will download, install and configure:
 1. From the program menu select **FileZilla > Settings**
 2. In the Settings window select **Connections > SFTP**
 3. Click the **Add key file** button  
-    - A file dialog opens. Navigate to the Desktop and **Open** the **Server Key** (synthetic_rsa.pem)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-settings-1.png" vspace="16"/>  
+    - A file dialog opens. Navigate to the Desktop and **Open** the server access key (synthetic_rsa.pem)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-settings-1.png" vspace="16"/>  
 
 4. Click the **OK** button to exit the Settings window
 5. From the program menu select **File > Site Manager**
@@ -35,9 +35,9 @@ To connect with the server we will download, install and configure:
     - **Protocol:** SFTP
     - **Logon Type:** Normal
     - **User:** `ubuntu`
-    - **Password:** clear the default value so that this field is empty<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-site-manager.png" vspace="16"/>  
+    - **Password:** clear the default value so that this field is empty<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-settings-2.png" vspace="16"/>  
 8. Click the **Connect** button
-9. Click **OK** in the security alert FileZilla raises when you first connect<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-unknown-host.png" vspace="16"/>
+9. Click **OK** in the security alert FileZilla raises when you first connect<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-settings-3.png" vspace="16"/>
 
 **You have connected to the server**  
 FileZilla shows the files on the server in the panel on the right<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-remote.png" vspace="16"/> . 
