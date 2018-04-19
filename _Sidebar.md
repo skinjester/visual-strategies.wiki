@@ -11,6 +11,7 @@
 
 [Definitions](https://github.com/skinjester/visual-strategies/wiki/Definitions)  
 
-<br>
-<br>
-Gary Boodhoo | info@deepdreamvisionquest.com | Follow me on Instagram @deepdreamvisionquest 
+-----
+
+Gary Boodhoo, info@deepdreamvisionquest.com<br>
+Follow me on Instagram @deepdreamvisionquest 
