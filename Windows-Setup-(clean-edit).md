@@ -25,8 +25,8 @@ To connect with the server we will download, install and configure:
 
 **Configure PuTTY**
 1. Locate the application on your computer.
-    - Click **Start** <img src="https://github.com/skinjester/visual-strategies/blob/master/windows-icon-16px.png"/> and scroll through the list until you find the Putty folder<br><img src="https://github.com/skinjester/visual-strategies/blob/master/windows-start-putty.png" vspace="16"/> 
-2. Expand the folder, and click on the icon labeled "PuTTY"<br><img src="https://github.com/skinjester/visual-strategies/blob/master/windows-start-putty-2.png" vspace="16"/> 
+    - Click **Start** <img src="https://github.com/skinjester/visual-strategies/blob/master/windows-icon-16px.png"/> and scroll through the list until you find the Putty folder<br><img src="https://github.com/skinjester/visual-strategies/blob/master/windows-start-putty.png" vspace="16"/>   
+    - Expand the folder, and click on the icon labeled "PuTTY"<br><img src="https://github.com/skinjester/visual-strategies/blob/master/windows-start-putty-2.png" vspace="16"/>   
 3. When PuTTY launches, the configuration dialog appears
 4. In the Category pane on the left, choose **Session** and complete the following fields: 
     - **Host Name:** `ubuntu@ec2-35-167-188-17.us-west-2.compute.amazonaws.com`  
