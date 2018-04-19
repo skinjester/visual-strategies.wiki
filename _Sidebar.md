@@ -14,5 +14,5 @@
 -----
 
 Gary Boodhoo<br>
-> [DeepDreamVisionQuest](https://www.deepdreamvisionquest.com/)<br>
+[DeepDreamVisionQuest](https://www.deepdreamvisionquest.com/)<br>
 Follow me on Instagram @deepdreamvisionquest
