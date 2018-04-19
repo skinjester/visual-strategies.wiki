@@ -59,8 +59,15 @@ To connect with the server we will download, install and configure:
 3. Click the **Add key file** button  
     - A file dialog opens. Navigate to the Desktop and **Open** the **Server Key** (synthetic_rsa.ppk)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/file-dialog-2.png" vspace="16"/>  
 
-1. From the program menu select **File > Site Manager**
-2. In the Site Manager window, click the **New Site** button
+4. Click the **OK** button to exit the Settings window
+5. From the program menu select **File > Site Manager**
+6. The Site Manager window opens. Click the **New Site** button
+7. Complete the following fields:
+    - **Host:** `ec2-35-167-188-17.us-west-2.compute.amazonaws.com`
+    - **Protocol:** SFTP
+    - **Logon Type:** Normal
+    - **User:** ubuntu
+    - **Password:** clear the default value so that this field is empty<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-site-manager.png" vspace="16"/>  
 
 
 
