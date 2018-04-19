@@ -15,7 +15,7 @@ To connect with the server we will download, install and configure:
 ## Install FileZilla  
 1. Find the FileZilla installer on the Desktop and double-click<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-icon.png" vspace="16"/> 
 
-2. Double-click the FileZilla application when it appears on the Desktop<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-app-icon.png" vspace="16"/>
+2. The application appears on the Desktop. Double-click to launch it now<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-app-icon.png" vspace="16"/>
 
 3. Step through the installation process by pressing **Next**, etc…
 4. FileZilla launches when installation completes
