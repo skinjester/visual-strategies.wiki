@@ -29,12 +29,12 @@ To connect with the server we will download, install and configure:
 
     - Expand the folder, and launch **PuTTY**<br><img src="https://github.com/skinjester/visual-strategies/blob/master/windows-start-putty-2.png" vspace="16"/>   
 
-3. When PuTTY launches, the configuration dialog appears
-4. In the Category pane on the left, choose **Session** and complete the following fields: 
+2. The Configuration Window opens. In the left panel, choose **Session** and complete the following fields: 
     - **Host Name:** `ubuntu@ec2-35-167-188-17.us-west-2.compute.amazonaws.com`  
 (copy this and paste it into the text field)
     - **Port:** `22` 
-    - **Connection type:** `SSH`  
+    - **Connection type:** `SSH`<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-a.png" vspace="16"/>
+ 
 5. In the Category pane on the left, expand **Connection,** expand **SSH,** then select **Auth.** and complete the following fields:
     - Under Authetication Parameters (on the right) select **Browse.**
     - A file requester dialog opens
