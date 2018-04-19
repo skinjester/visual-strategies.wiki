@@ -35,9 +35,11 @@ To connect with the server we will download, install and configure:
     - **Protocol:** SFTP
     - **Logon Type:** Normal
     - **User:** `ubuntu`
-    - **Password:** clear the default value so that this field is empty<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-settings-2.png" vspace="16"/>  
-8. Click the **Connect** button
-9. Click **OK** in the security alert FileZilla raises when you first connect<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-settings-3.png" vspace="16"/>
+    - **Password:** clear the default value so that this field is empty<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-settings-2.png" vspace="16"/> 
+
+### Connect to the server    
+1. Click the **Connect** button at the bottom of the Site Manager window
+2. Click **OK** in the security alert FileZilla raises when you first connect<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-settings-3.png" vspace="16"/>
 
 **You have connected to the server**  
 FileZilla shows the files on the server in the panel on the right<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-ui.png" vspace="16"/> . 
