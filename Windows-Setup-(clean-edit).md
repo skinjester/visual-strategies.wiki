@@ -1,9 +1,14 @@
+
 To connect with the server we will download, install and configure:
 - A **server access key**, which serves as a kind of password for logging in to the server.
 - **PuTTY,** an open source terminal emulator. This provides a command prompt to the server which lets you start, stop and monitor the image rendering process. 
 - **FileZilla,** an open source file transfer application. This provides a drag and drop interface for transferring files between the server and your laptop. 
 
+
 ## Download the software  
+<img src="https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png"/>
+<img src="https://github.com/skinjester/visual-strategies/blob/master/save-to-desktop-dialog.png"/>  
+
 **Save the server access key to the Desktop:**  
 1. Right click on the link below and choose _Save link as..._:  
 [synthetic_rsa.ppk](http://skinjester.com/workshop/synthetic_rsa.ppk)   
@@ -50,6 +55,7 @@ A short readout displays in the command line. Congratulations!
 **Configure FileZilla**  
 1. abc
 2. abc
+
 
 
 
