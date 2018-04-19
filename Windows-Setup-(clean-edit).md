@@ -18,11 +18,10 @@ To connect with the server we will download, install and configure:
 [FileZilla_3.32.0_win64-setup.exe](https://dl2.cdn.filezilla-project.org/client/FileZilla_3.32.0_win64-setup.exe)  
 
 ## Install PuTTY 
-1. Find the PuTTY installer on the desktop <br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-installer-icon.png" vspace="16"/> 
+1. Find the PuTTY installer on the desktop and launch it<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-installer-icon.png" vspace="16"/> 
 
-2. Double-click on the PuTTY installer to launch it.
-3. Step through the installation prompts by pressing .
-4. When Windows asks "Do you want to allow this app to make changes to your PC?", choose **Yes**  
+2. Step through the installation process by pressing **Next**.
+4. When Windows asks "Do you want to allow this app to make changes to your PC?", choose **Yes**<br><img src="https://github.com/skinjester/visual-strategies/blob/master/UAC-dialog-1.png" vspace="16"/>
 
 **Configure PuTTY**
 1. Locate the application on your computer. Click on the Start Menu and scroll through the list of programs until you find the Putty folder (this listing is usually alphabetical.)
