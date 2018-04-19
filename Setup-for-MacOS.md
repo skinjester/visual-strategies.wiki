@@ -13,9 +13,9 @@ To connect with the server we will download, install and configure:
 [FileZilla_3.32.0_macosx-x86.app.tar.bz2](https://dl1.cdn.filezilla-project.org/client/FileZilla_3.32.0_macosx-x86.app.tar.bz2)  
 
 ## Install FileZilla  
-1. Find the FileZilla installer on the desktop and launch it<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-icon.png" vspace="16"/> 
+1. Find the FileZilla installer on the Desktop and double-click<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-icon.png" vspace="16"/> 
 
-2. Press **Yes** when Windows asks _Do you want to allow this app to make changes to your PC?_<br><img src="https://github.com/skinjester/visual-strategies/blob/master/FileZilla-UAC.png" vspace="16"/>
+2. Double-click the FileZilla application when it appears on the Desktop<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-app-icon.png" vspace="16"/>
 
 3. Step through the installation process by pressing **Next**, etc…
 4. FileZilla launches when installation completes
