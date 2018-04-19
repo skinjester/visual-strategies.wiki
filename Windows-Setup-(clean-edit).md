@@ -6,25 +6,26 @@ To connect with the server we will download, install and configure:
 
 ## Download the software  
 **Save the server access key to the Desktop:**  
-1. Right click on the link below and choose _Save link as..._:  
+- Right click on the link below and choose _Save link as..._:  
 [synthetic_rsa.ppk](http://skinjester.com/workshop/synthetic_rsa.ppk)   
  
 **Save the PuTTY installer to the Desktop:**  
-1. Right click on the link below and choose _Save link as..._   
+- Right click on the link below and choose _Save link as..._   
 [putty-64bit-0.70-installer.msi](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)  
 
 **Save the FileZilla installer to the Desktop:**   
-1. Right click on the link below and choose _Save link as..._   
+- Right click on the link below and choose _Save link as..._   
 [FileZilla_3.32.0_win64-setup.exe](https://dl2.cdn.filezilla-project.org/client/FileZilla_3.32.0_win64-setup.exe)  
 
 ## Install PuTTY 
 1. Find the PuTTY installer on the desktop and launch it<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-installer-icon.png" vspace="16"/> 
 
 2. Step through the installation process by pressing **Next**.
-4. Press **Yes** when Windows asks "Do you want to allow this app to make changes to your PC?"<br><img src="https://github.com/skinjester/visual-strategies/blob/master/UAC-dialog-2.png" vspace="16"/>
+4. Press **Yes** when Windows asks _Do you want to allow this app to make changes to your PC?_<br><img src="https://github.com/skinjester/visual-strategies/blob/master/UAC-dialog-2.png" vspace="16"/>
 
 **Configure PuTTY**
-1. Locate the application on your computer. Click on the Start Menu and scroll through the list of programs until you find the Putty folder (this listing is usually alphabetical.)
+1. Locate the application on your computer.
+    - Click **Start** <img src="https://github.com/skinjester/visual-strategies/blob/master/windows-icon-16px.png"/> and scroll through the list of programs until you find the Putty folder (this listing is usually alphabetical.)
 2. Expand the folder, and click on the icon labeled "PuTTY" 
 3. When PuTTY launches, the configuration dialog appears
 4. In the Category pane on the left, choose **Session** and complete the following fields: 
