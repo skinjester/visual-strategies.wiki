@@ -40,8 +40,9 @@ To connect with the server we will download, install and configure:
 
     - A file dialog opens. Navigate to the Desktop and select the **Server Key** (synthetic_rsa.ppk)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-privatekey-file-dialog.png" vspace="16"/>
 
-6. Select the **Open** button at the bottom of the PuTTY window to connect with the server
-7. Because this is the first time you have connected to this server, PuTTY displays a security alert that asks whether you trust the host you are connecting to. Choose **Yes.** 
+**Connect to the server**
+6. Click on the **Open** button at the bottom of the PuTTY window
+7. Click **Yes** in the security alert PuTTY displays<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-privatekey-file-dialog.png" vspace="16"/>
 
 You are now connected to the server. The configuration window is replaced by a UNIX command line. To verify that everything is working, type the following into the command line: 
 
