@@ -38,7 +38,7 @@ To connect with the server we will download, install and configure:
 5. In left panel, select **Connection,** then **SSH,** then **Auth** and complete the following fields:
     - **Authetication Parameters:** click on the **Browse** button
     - A file dialog opens
-    - Navigate to the Desktop and double-click the **Server Key** (synthetic_rsa.ppk)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-privatekey-file-dialog" vspace="16"/>
+        - Navigate to the Desktop and open the **Server Key** (synthetic_rsa.ppk)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-privatekey-file-dialog.png" vspace="16"/>
 
 6. Select the **Open** button at the bottom of the PuTTY window to connect with the server
 7. Because this is the first time you have connected to this server, PuTTY displays a security alert that asks whether you trust the host you are connecting to. Choose **Yes.** 
