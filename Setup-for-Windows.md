@@ -22,7 +22,7 @@ To connect with the server we will download, install and configure:
 2. Step through the installation process by pressing **Next**, etc…
 4. Press **Yes** when Windows asks _Do you want to allow this app to make changes to your PC?_<br><img src="https://github.com/skinjester/visual-strategies/blob/master/UAC-dialog-2.png" vspace="16"/>
 
-**Configure PuTTY**
+### Configure PuTTY  
 1. Locate the application on your computer.
     - Click **Start** <img src="https://github.com/skinjester/visual-strategies/blob/master/windows-icon-16px.png"/> and scroll through the list until you find the **PuTTY folder**<br><img src="https://github.com/skinjester/visual-strategies/blob/master/windows-start-putty.png" vspace="16"/>   
 
@@ -39,7 +39,7 @@ To connect with the server we will download, install and configure:
 
     - A file dialog opens. Navigate to the Desktop and select the **Server Key** (synthetic_rsa.ppk)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/file-dialog-2.png" vspace="16"/>
 
-**Connect to the server**  
+### Connect to the server   
 1. Click on the **Open** button at the bottom of the PuTTY window
 2. Click **Yes** in the security alert PuTTY displays<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-security-alert.png" vspace="16"/>
 
@@ -54,7 +54,7 @@ The configuration window is replaced by a UNIX command line.<br><img src="https:
 3. Step through the installation process by pressing **Next**, etc…
 4. FileZilla launches when installation completes
 
-**Configure FileZilla**  
+### Configure FileZilla  
 1. From the program menu select **Edit > Settings**
 2. In the Settings window select **Connections > SFTP**
 3. Click the **Add key file** button  
