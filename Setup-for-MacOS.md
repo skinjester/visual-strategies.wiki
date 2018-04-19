@@ -21,7 +21,7 @@ To connect with the server we will download, install and configure:
 
 4. FileZilla launches when installation completes
 
-**Configure FileZilla**  
+### Configure FileZilla 
 1. From the program menu select **FileZilla > Settings**
 2. In the Settings window select **Connections > SFTP**
 3. Click the **Add key file** button  
