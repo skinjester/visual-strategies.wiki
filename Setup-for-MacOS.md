@@ -17,15 +17,15 @@ To connect with the server we will download, install and configure:
 
 2. The application appears on the Desktop. Double-click to launch it now<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-app-icon.png" vspace="16"/>
 
-3. Click **Open** when MacOS asks if you are sure you want to open this application<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-app-icon.png" vspace="16"/> . 
+3. Click **Open** when MacOS asks if you are sure you want to open this application<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-alert-2.png" vspace="16"/> . 
 
 4. FileZilla launches when installation completes
 
 **Configure FileZilla**  
-1. From the program menu select **Edit > Settings**
+1. From the program menu select **FileZilla > Settings**
 2. In the Settings window select **Connections > SFTP**
 3. Click the **Add key file** button  
-    - A file dialog opens. Navigate to the Desktop and **Open** the **Server Key** (synthetic_rsa.ppk)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/file-dialog-2.png" vspace="16"/>  
+    - A file dialog opens. Navigate to the Desktop and **Open** the **Server Key** (synthetic_rsa.pem)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-settings-1.png" vspace="16"/>  
 
 4. Click the **OK** button to exit the Settings window
 5. From the program menu select **File > Site Manager**
