@@ -48,7 +48,7 @@ To connect with the server we will download, install and configure:
 ## Install FileZilla  
 1. Find the FileZilla installer on the desktop and launch it<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-icon.png" vspace="16"/> 
 
-2. Press **Yes** when Windows asks _Do you want to allow this app to make changes to your PC?_<br><img src="https://github.com/skinjester/visual-strategies/blob/master/UAC-dialog-2.png" vspace="16"/>
+2. Press **Yes** when Windows asks _Do you want to allow this app to make changes to your PC?_<br><img src="https://github.com/skinjester/visual-strategies/blob/master/FileZilla-UAC.png" vspace="16"/>
 
 3. Step through the installation process by pressing **Next**
 4. FileZilla launches when installation completes
