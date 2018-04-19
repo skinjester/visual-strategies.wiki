@@ -13,7 +13,7 @@
 
 -----
 
-<p>Gary Boodhoo<br>
-[DeepDreamVisionQuest](https://www.deepdreamvisionquest.com/)
-info@deepdreamvisionquest.com</p>
-<p>Follow me on Instagram @deepdreamvisionquest</p>
+Gary Boodhoo<br>
+[DeepDreamVisionQuest](https://www.deepdreamvisionquest.com/)<br>
+info@deepdreamvisionquest.com<br><br>
+Follow me on Instagram @deepdreamvisionquest
