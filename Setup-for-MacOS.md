@@ -5,7 +5,7 @@ To connect with the server we will download, install and configure:
 ## Download the software  
 **Save the server access key to the Desktop:**  
 - Right click on the link below and choose _Save link as..._:  
-[synthetic_rsa.ppk](http://skinjester.com/workshop/synthetic_rsa.pem)   
+[synthetic_rsa.pem](http://skinjester.com/workshop/synthetic_rsa.pem)   
  
 **Save the PuTTY installer to the Desktop:**  
 - Right click on the link below and choose _Save link as..._   
