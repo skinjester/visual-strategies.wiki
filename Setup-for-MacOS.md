@@ -1,7 +1,7 @@
 To connect with the server we will download, install and configure:
 - A **server access key**, which serves as a kind of password for logging in to the server.
 - **FileZilla,** an open source file transfer application. This provides a drag and drop interface for transferring files between the server and your laptop. 
-- **Terminal** a built-in Apple utility which provides a command line interface for UNIX operating systems
+- **Terminal,** a built-in Apple utility which provides a command line interface for UNIX operating systems
 
 ## Download the software  
 **Save the server access key to the Desktop:**  
