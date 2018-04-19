@@ -6,7 +6,9 @@ To connect with the server we will download, install and configure:
 
 
 ## Download the software  
+<p align="center>
 <img src="https://github.com/skinjester/visual-strategies/blob/master/saveas-putty.png" vspace="10"/>
+</p>
 
 **Save the server access key to the Desktop:**  
 1. Right click on the link below and choose _Save link as..._:  
