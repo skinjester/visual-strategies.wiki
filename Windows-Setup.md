@@ -63,7 +63,7 @@ To connect with the server we will download, install and configure:
 5. From the program menu select **File > Site Manager**
 6. The Site Manager window opens. Click the **New Site** button
 7. Complete the following fields:
-    - **Host:** `ec2-35-167-188-17.us-west-2.compute.amazonaws.com`
+    - **Host:** `ec2-35-167-188-17.us-west-2.compute.amazonaws.com` (copy this and paste into the field)
     - **Protocol:** SFTP
     - **Logon Type:** Normal
     - **User:** ubuntu
