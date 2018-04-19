@@ -19,7 +19,7 @@ To connect with the server we will download, install and configure:
 ## Install PuTTY 
 1. Find the PuTTY installer on the desktop and launch it<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-installer-icon.png" vspace="16"/> 
 
-2. Step through the installation process by pressing **Next**.
+2. Step through the installation process by pressing **Next**, etc…
 4. Press **Yes** when Windows asks _Do you want to allow this app to make changes to your PC?_<br><img src="https://github.com/skinjester/visual-strategies/blob/master/UAC-dialog-2.png" vspace="16"/>
 
 **Configure PuTTY**
@@ -35,7 +35,7 @@ To connect with the server we will download, install and configure:
     - **Connection type:** `SSH`<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-a.png" vspace="16"/>
  
 5. In left panel, select **Connection,** then **SSH,** then **Auth**
-    - Click on the **Browse** button<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-c.png" vspace="16"/>
+    - Click on the **Browse** button<br><img src="https://github.com/skinjester/visual-strategies/blob/master/file-dialog-2.png" vspace="16"/>
 
     - A file dialog opens. Navigate to the Desktop and select the **Server Key** (synthetic_rsa.ppk)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-privatekey-file-dialog.png" vspace="16"/>
 
@@ -50,12 +50,16 @@ To connect with the server we will download, install and configure:
 
 2. Press **Yes** when Windows asks _Do you want to allow this app to make changes to your PC?_<br><img src="https://github.com/skinjester/visual-strategies/blob/master/FileZilla-UAC.png" vspace="16"/>
 
-3. Step through the installation process by pressing **Next**
+3. Step through the installation process by pressing **Next**, etc…
 4. FileZilla launches when installation completes
 
 **Configure FileZilla**  
-1. abc
-2. abc
+1. From the program menu select **Edit > Settings**
+2. In the Settings window select **Connections > SFTP**
+3. Click the** Add key file** button
+    - A file dialog opens. Navigate to the Desktop and select the **Server Key** (synthetic_rsa.ppk)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-privatekey-file-dialog.png" vspace="16"/>
+1. From the program menu select **File > Site Manager**
+2. In the Site Manager window, click the **New Site** button
 
 
 
