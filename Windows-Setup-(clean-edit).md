@@ -36,7 +36,7 @@ To connect with the server we will download, install and configure:
     - **Connection type:** `SSH`<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-a.png" vspace="16"/>
  
 5. In left panel, select **Connection,** then **SSH,** then **Auth**
-    - **Authetication Parameters:** click on the **Browse** button<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-c.png" vspace="16"/>
+    - Click on the **Browse** button<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-c.png" vspace="16"/>
 
     - A file dialog opens. Navigate to the Desktop and select the **Server Key** (synthetic_rsa.ppk)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-privatekey-file-dialog.png" vspace="16"/>
 
