@@ -44,11 +44,7 @@ To connect with the server we will download, install and configure:
 1. Click on the **Open** button at the bottom of the PuTTY window
 2. Click **Yes** in the security alert PuTTY displays<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-security-alert.png" vspace="16"/>
 
-You are now connected to the server. The configuration window is replaced by a UNIX command line. To verify that everything is working, type the following into the command line: 
-
-`nvidia-smi`  
-
-A short readout displays in the command line. Congratulations!
+3. You are now connected to the server. The configuration window is replaced by a UNIX command line.<br><img src="https://github.com/skinjester/visual-strategies/blob/master/cli-1.png" vspace="16"/>
 
 ## Install FileZilla  
 1. abc
