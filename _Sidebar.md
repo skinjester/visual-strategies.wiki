@@ -1,3 +1,4 @@
+# [Home](https://github.com/skinjester/visual-strategies/wiki)
 # Setup
 - [Setup for MacOS](https://github.com/skinjester/visual-strategies/wiki/Setup-for-MacOS)
 - [Setup for Windows](https://github.com/skinjester/visual-strategies/wiki/Setup-for-Windows)
