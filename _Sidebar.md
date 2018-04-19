@@ -1,4 +1,4 @@
-Setup
+#Setup
 - [Setup for MacOS](https://github.com/skinjester/visual-strategies/wiki/Setup-for-MacOS)
 - [Setup for Windows](https://github.com/skinjester/visual-strategies/wiki/Setup-for-Windows)
 
@@ -12,4 +12,4 @@ Examples
 
 Gary Boodhoo<br> 
 [DeepDreamVisionQuest](https://www.deepdreamvisionquest.com/)<br>
-Follow me on [INSTAGRAM](https://www.instagram.com/deepdreamvisionquest/)`
+Follow me on [INSTAGRAM](https://www.instagram.com/deepdreamvisionquest/)
