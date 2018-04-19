@@ -56,8 +56,9 @@ To connect with the server we will download, install and configure:
 **Configure FileZilla**  
 1. From the program menu select **Edit > Settings**
 2. In the Settings window select **Connections > SFTP**
-3. Click the** Add key file** button
-    - A file dialog opens. Navigate to the Desktop and select the **Server Key** (synthetic_rsa.ppk)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-privatekey-file-dialog.png" vspace="16"/>
+3. Click the **Add key file** button  
+    - A file dialog opens. Navigate to the Desktop and **Open** the **Server Key** (synthetic_rsa.ppk)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/file-dialog-2.png" vspace="16"/>  
+
 1. From the program menu select **File > Site Manager**
 2. In the Site Manager window, click the **New Site** button
 
