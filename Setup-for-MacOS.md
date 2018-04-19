@@ -7,13 +7,9 @@ To connect with the server we will download, install and configure:
 - Right click on the link below and choose _Save link as..._:  
 [synthetic_rsa.pem](http://skinjester.com/workshop/synthetic_rsa.pem)   
  
-**Save the PuTTY installer to the Desktop:**  
-- Right click on the link below and choose _Save link as..._   
-[putty-64bit-0.70-installer.msi](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)  
-
 **Save the FileZilla installer to the Desktop:**   
 - Right click on the link below and choose _Save link as..._   
-[FileZilla_3.32.0_win64-setup.exe](https://dl2.cdn.filezilla-project.org/client/FileZilla_3.32.0_win64-setup.exe)  
+[FileZilla_3.32.0_macosx-x86.app.tar.bz2](https://dl1.cdn.filezilla-project.org/client/FileZilla_3.32.0_macosx-x86.app.tar.bz2)  
 
 ## Install PuTTY 
 1. Find the PuTTY installer on the desktop and launch it<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-installer-icon.png" vspace="16"/> 
