@@ -1,4 +1,3 @@
-
 To connect with the server we will download, install and configure:
 - A **server access key**, which serves as a kind of password for logging in to the server.
 - **PuTTY,** an open source terminal emulator. This provides a command prompt to the server which lets you start, stop and monitor the image rendering process. 
