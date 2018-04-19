@@ -21,7 +21,7 @@ To connect with the server we will download, install and configure:
 1. Find the PuTTY installer on the desktop and launch it<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-installer-icon.png" vspace="16"/> 
 
 2. Step through the installation process by pressing **Next**.
-4. When Windows asks "Do you want to allow this app to make changes to your PC?", choose **Yes**<br><img src="https://github.com/skinjester/visual-strategies/blob/master/UAC-dialog-1.png" vspace="16"/>
+4. Press **Yes** when Windows asks "Do you want to allow this app to make changes to your PC?"<br><img src="https://github.com/skinjester/visual-strategies/blob/master/UAC-dialog-2.png" vspace="16"/>
 
 **Configure PuTTY**
 1. Locate the application on your computer. Click on the Start Menu and scroll through the list of programs until you find the Putty folder (this listing is usually alphabetical.)
