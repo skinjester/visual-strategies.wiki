@@ -69,8 +69,10 @@ The configuration window is replaced by a UNIX command line.<br><img src="https:
     - **Logon Type:** Normal
     - **User:** `ubuntu`
     - **Password:** clear the default value so that this field is empty<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-site-manager.png" vspace="16"/>  
-8. Click the **Connect** button
-9. Click **OK** in the security alert FileZilla raises when you first connect<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-unknown-host.png" vspace="16"/>
+
+### Connect to the server   
+1. Click the **Connect** button
+2. Click **OK** in the security alert FileZilla raises when you first connect<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-unknown-host.png" vspace="16"/>
 
 **You have connected to the server**  
 FileZilla shows the files on the server in the panel on the right<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-remote.png" vspace="16"/>
