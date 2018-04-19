@@ -9,10 +9,8 @@
 
 [Reference](https://github.com/skinjester/visual-strategies/wiki/Reference)  
 
-[Definitions](https://github.com/skinjester/visual-strategies/wiki/Definitions)  
+[Definitions](https://github.com/skinjester/visual-strategies/wiki/Definitions)<br><br>  
 
------
-
-Gary Boodhoo<br>
-[DeepDreamVisionQuest](https://www.deepdreamvisionquest.com/)<br><br>
-Follow me on [INSTAGRAM](https://www.instagram.com/deepdreamvisionquest/)
+Gary Boodhoo<br> 
+[DeepDreamVisionQuest](https://www.deepdreamvisionquest.com/)<br>
+Follow me on [INSTAGRAM](https://www.instagram.com/deepdreamvisionquest/)`
