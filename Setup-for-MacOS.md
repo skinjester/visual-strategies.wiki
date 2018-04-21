@@ -42,7 +42,28 @@ To connect with the server we will download, install and configure:
 2. Click **OK** in the security alert FileZilla raises when you first connect<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-settings-3.png" vspace="16"/>
 
 **You have connected to the server**  
-FileZilla shows the files on the server in the panel on the right<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-ui.png" vspace="16"/> . 
+FileZilla shows the files on the server in the panel on the right<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-ui.png" vspace="16"/>     
 
-## Configure the Terminal
-  
+## Open the Terminal
+1. Find the Terminal utility by clicking the Search icon in the menu bar at the top right of your screen<br><img src="https://github.com/skinjester/visual-strategies/blob/master/search.png" vspace="16"/> 
+
+2. The search box appears<br><img src="https://github.com/skinjester/visual-strategies/blob/master/search-box.png" vspace="16"/> 
+
+3. Type the word "Terminal" and a list of search results is returned<br><img src="https://github.com/skinjester/visual-strategies/blob/master/search-results.png" vspace="16"/> 
+
+4. Double-click Terminal.app to launch it and the Terminal window opens<br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-window.png" vspace="16"/> 
+
+### Connect to the server    
+1. **Copy** this command: `cd ./Desktop`
+2. **Right-click** anywhere in the Terminal window and **Paste**<br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-paste.png" vspace="16"/>
+
+3. Now press **Enter** to execute this command<br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-1.png" vspace="16"/>
+
+4. **Copy/Paste** this command into the Terminal window, then press **Enter**: `chmod 400 synthetic_rsa.pem`<br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-chmod.png" vspace="16"/>
+
+5. **Copy/Paste** this command into the Terminal window, then press **Enter**: `ssh -i "synthetic_rsa.pem" ubuntu@ec2-34-212-24-226.us-west-2.compute.amazonaws.com`<br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-2.png" vspace="16"/>
+
+6. Type `yes` in response to the security warning that appears, then press **Enter**  
+
+**You have connected to the server**  
+<img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-connected.png" vspace="16"/>     
