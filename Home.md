@@ -14,13 +14,14 @@ The [neural-style code](https://github.com/jcjohnson/neural-style) was written b
 
 ## Getting Started ##
 The server needs three inputs before it can synthesize an output:
-### A content image
+
+### The content image
 This is the image to be styled<br><img src="https://github.com/skinjester/visual-strategies/blob/master/pigeon2.jpg" width="300" vspace="16"/>
 
-### A style image
+### The style image
 The neural net takes its stylistic cues from this image<br><img src="https://github.com/skinjester/visual-strategies/blob/master/06-klimt-sm.jpg" width="300" vspace="16"/>
 
-### A render scripr
+### The render script
 This is a batch file which runs the neural-style algorithm upon the specified style and content images using specified parameters
 
 ```
