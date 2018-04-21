@@ -27,7 +27,6 @@ This is a batch file which runs the neural-style algorithm upon the specified st
 ```
 #!/bin/bash
 
-
 # 1. replace this with the filename of your content image
 CONTENT_IMAGE=radiometer.jpg
 
@@ -41,10 +40,13 @@ IMAGE_PATH=./
 OUTPUT_IMAGE=${IMAGE_PATH}output/${SCRIPT_NAME%.*}.png
 
 
+# rendering parameters
 STYLE_WEIGHT=5e3 # default is 5e2
 CONTENT_WEIGHT=5e0 # default is 5e0
-STYLE_SCALE=1.1
+STYLE_SCALE=1.1 # default is 1.0
+OUTPUT_SIZE=512 # default is 512
 
+# runs neural style w specified images and rendering parameters
 th neural_style.lua \
   -content_image $IMAGE_PATH$CONTENT_IMAGE \
   -style_image $IMAGE_PATH$STYLE_IMAGE \
@@ -53,7 +55,7 @@ th neural_style.lua \
   -print_iter 100 \
   -content_weight $CONTENT_WEIGHT \
   -style_weight $STYLE_WEIGHT \
-  -image_size 512 \
+  -image_size $OUTPUT_SIZE \
   -tv_weight 0 \
   -backend cudnn -cudnn_autotune \
   -gpu 0 \
