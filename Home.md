@@ -34,8 +34,8 @@ CONTENT_IMAGE=radiometer.jpg
 STYLE_IMAGE=starry-2.jpg
 
 # rendering parameters
-STYLE_WEIGHT=5e3 # default is 5e2
-CONTENT_WEIGHT=5e0 # default is 5e0
+STYLE_WEIGHT=5e3 # default is 5e2 (500)
+CONTENT_WEIGHT=5e0 # default is 5e0 (5)
 STYLE_SCALE=1.1 # default is 1.0
 OUTPUT_SIZE=512 # default is 512
 
