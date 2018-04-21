@@ -55,13 +55,13 @@ FileZilla shows the files on the server in the panel on the right<br><img src="h
 
 ### Connect to the server    
 1. **Copy** this command: `cd ./Desktop`
-2. Click anywhere in the Terminal window, then **Right-click > Paste**<br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-paste-1.png" vspace="16"/>
-
-3. Now press **Enter** to execute the command.<br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-paste-2.png" vspace="16"/>
+    1. **Click** anywhere in the Terminal window
+    1. **Right-click > Paste**
+    1. Press **Enter**<br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-paste.png" vspace="16"/><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-paste-1.png" /><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-paste-2.png" />
 
 4. **Copy** this command `chmod 400 synthetic_rsa.pem`
-    - **Click** anywhere in the Terminal window
-    - **Right-click > Paste** then press **Enter** to execute the command<br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-chmod.png" vspace="16"/>
+    1. **Click** anywhere in the Terminal window
+    1. **Right-click > Paste** then press **Enter** <br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-chmod.png" vspace="16"/>
 
 5. **Copy/Paste** this command into the Terminal window, then press **Enter**: `ssh -i "synthetic_rsa.pem" ubuntu@ec2-34-212-24-226.us-west-2.compute.amazonaws.com`<br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-2.png" vspace="16"/>
 
