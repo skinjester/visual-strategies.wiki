@@ -2,7 +2,6 @@
 # Setup
 - [Setup for MacOS](https://github.com/skinjester/visual-strategies/wiki/Setup-for-MacOS)
 - [Setup for Windows](https://github.com/skinjester/visual-strategies/wiki/Setup-for-Windows)
-- [After Setting Up](https://github.com/skinjester/visual-strategies/wiki/After-Setting-Up)
 
 # Examples
 - Example 1
