@@ -27,24 +27,22 @@ This is a batch file which runs the neural-style algorithm upon the specified st
 ```
 #!/bin/bash
 
-# 1. replace this with the filename of your content image
+# Replace this with the filename of your content image
 CONTENT_IMAGE=radiometer.jpg
 
-# 2. replace this with the filename of your style image
+# Replace this with the filename of your style image
 STYLE_IMAGE=starry-2.jpg
-
-
-# housekeeping
-SCRIPT_NAME=`basename "$0"`
-IMAGE_PATH=./
-OUTPUT_IMAGE=${IMAGE_PATH}output/${SCRIPT_NAME%.*}.png
-
 
 # rendering parameters
 STYLE_WEIGHT=5e3 # default is 5e2
 CONTENT_WEIGHT=5e0 # default is 5e0
 STYLE_SCALE=1.1 # default is 1.0
 OUTPUT_SIZE=512 # default is 512
+
+# housekeeping
+SCRIPT_NAME=`basename "$0"`
+IMAGE_PATH=./
+OUTPUT_IMAGE=${IMAGE_PATH}output/${SCRIPT_NAME%.*}.png
 
 # runs neural style w specified images and rendering parameters
 th neural_style.lua \
