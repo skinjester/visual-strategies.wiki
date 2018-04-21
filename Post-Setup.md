@@ -1,0 +1,1 @@
+After setting up your laptop to connect with the server
