@@ -14,9 +14,39 @@ The [neural-style code](https://github.com/jcjohnson/neural-style) was written b
 
 ## Getting Started ##
 The server needs 3 inputs before it can paint:
-1. A content image - this is the image to be styled
-2. A style image - the neural net takes its stylistic cues from this image 
+1. A content image - this is the image to be styled<br><img src="https://github.com/skinjester/visual-strategies/blob/master/pigeon2.jpg" width="300" vspace="16"/>
+
+2. A style image - the neural net takes its stylistic cues from this image<br><img src="https://github.com/skinjester/visual-strategies/blob/master/06-klimt-sm.jpg" width="300" vspace="16"/>
+
 3. A render script - when executed, this starts the rendering process
+
+```
+#!/bin/bash
+
+SCRIPT_NAME=`basename "$0"`
+IMAGE_PATH=../pictures/
+STYLE_IMAGE=style/06-klimt.jpg
+CONTENT_IMAGE=content/pigeon2.jpg
+OUTPUT_IMAGE=output/${SCRIPT_NAME%.*}.jpg
+
+STYLE_WEIGHT=5e5 # default is 5e2
+CONTENT_WEIGHT=5e3 # default is 5e0
+STYLE_SCALE=1.0
+
+th neural_style.lua \
+  -content_image $IMAGE_PATH$CONTENT_IMAGE \
+  -style_image $IMAGE_PATH$STYLE_IMAGE \
+  -output_image $IMAGE_PATH$OUTPUT_IMAGE \
+  -style_scale $STYLE_SCALE \
+  -print_iter 100 \
+  -content_weight $CONTENT_WEIGHT \
+  -style_weight $STYLE_WEIGHT \
+  -image_size 1024 \
+  -tv_weight 0 \
+  -backend cudnn -cudnn_autotune \
+  -gpu 0,1,2,3 \
+  -multigpu_strategy 3,6,12 \
+```
 
 Let's configure a workspace on our laptops to connect with the server. We'll need a way to transfer files, and we also need a way to run scripts. By the way, no programming experience is required. I've already written the render scripts, but you will need to edit them to use filenames of your own pictures.
 
