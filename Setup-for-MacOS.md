@@ -65,9 +65,8 @@ FileZilla shows the files on the server in the panel on the right<br><img src="h
 
 5. **Copy** this command `ssh -i "synthetic_rsa.pem" ubuntu@ec2-34-212-24-226.us-west-2.compute.amazonaws.com`
     1. **Click** anywhere in the Terminal window
-    1. **Right-click > Paste** then press **Enter**<br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-2.png" vspace="16"/>
-
-6. Type `yes` in response to the security warning that appears, then press **Enter**  
+    1. **Right-click > Paste** then press **Enter**
+    1. Type `yes` in response to the security warning that appears, then press **Enter** <br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-2.png" vspace="16"/>
 
 **You have connected to the server**  
 <img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-connected.png" vspace="16"/>     
