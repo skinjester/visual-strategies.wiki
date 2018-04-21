@@ -14,7 +14,7 @@ The [neural-style code](https://github.com/jcjohnson/neural-style) was written b
 
 ## Setup
 [Setup for macOS](https://github.com/skinjester/visual-strategies/wiki/Setup-for-macOS)    
-[Setup for Windows](https://github.com/skinjester/visual-strategies/wiki/Setup-for-Windows) .   
+[Setup for Windows](https://github.com/skinjester/visual-strategies/wiki/Setup-for-Windows)     
 
 ## Getting Started ##
 The server needs 3 inputs before it can paint:
