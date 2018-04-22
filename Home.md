@@ -31,35 +31,22 @@ This is a batch file which runs the neural-style algorithm upon the specified st
 # using Justin Johnson's neural-style repository
 # https://github.com/jcjohnson/neural-style
 
-
 # Replace this with the filename of your content image
-# example:
-# CONTENT_IMAGE=yourimagename.jpg (or .png)
-
 CONTENT_IMAGE=content-4.jpg
 
 # Replace this with the filename of your style image
-# example:
-# STYLE_IMAGE=yourimagename.jpg (or .png)
-
 STYLE_IMAGE=style-basket.jpg
 
-# Various parameters
-
+# Parameters
 STYLE_WEIGHT=8e3    # default = 5e2 | range 1e0 (1) - 10e5 (10000) 
 CONTENT_WEIGHT=2e3  # default = 5e0 | range 1e0 (1) - 10e5 (10000) 
 STYLE_SCALE=0.7     # default = 1.0 | range 0.1 - 2.0
 
-
-#### SYSTEM ####
-# some housekeeping
-
+# Housekeeping
 SCRIPT_NAME=`basename "$0"`
 IMAGE_PATH=./pictures/
 OUTPUT_IMAGE=./temp/${SCRIPT_NAME%.*}.png
 NEURALSTYLE=../../neural-style/
-
-# run neural style plz
 
 th ${NEURALSTYLE}neural_style.lua \
   -content_image $IMAGE_PATH$CONTENT_IMAGE \
