@@ -15,7 +15,7 @@
 * A few (3-7) personal images to get started with
 
 ## Background ##
-Neural artistic style transfer is a method for repainting images in the style of other images using a neural network. The algorithm is computationally intensive because it must be run about a thousand times to produce a decent picture. The bigger the picture, the longer this takes. In order to create rapidly, we'll run these computations on a remote graphics server.
+Neural artistic style transfer is a method for repainting images in the style of other images using a neural network. The algorithm is computationally intensive because it must be run about a thousand times to produce a decent picture. The bigger the picture, the longer this takes. In order to create rapidly, we'll run these computations on a remote graphics server. Some images work better together than others. You'll learn how to recognize and manipulate images that cause the neural network to produce personal outcomes. 
 
 The [neural-style code](https://github.com/jcjohnson/neural-style) was written by Justin Johnson, a PhD student in the Stanford Vision Lab. His work implements ideas described in the foundational paper, [A Neural Algorithm of Artistic Style](https://arxiv.org/abs/1508.06576) (Gatys, Ecker, Bethge, 1993). The "AI" for this workshop runs on an Amazon EC2 P3 server. This configuration is specific to this workshop and will only work for the time you're here. Ask me how to replicate this process at home if you're interested.
 
@@ -27,14 +27,14 @@ Before starting you'll need to setup a working environment.
 ## Getting Started  
 The server needs three **inputs** before it can synthesize an **output**:
 
-### 1. The content image
-This is the image to be styled (example)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/pigeon2.jpg" width="300" vspace="16"/><br>_(The pigeon was cut out of an original photograph and placed on top of a white background, strategically biasing the neural net's understanding of the image)_
+### 1. Content image
+<img src="https://github.com/skinjester/visual-strategies/blob/master/pigeon2.jpg" width="300" vspace="16"/><br>_The pigeon was cut out of an original photograph and placed on top of a white background, strategically biasing (distorting) the neural net's understanding of the image_
 
-### 2. The style image
-The neural net takes its stylistic cues from this image (example)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/06-klimt-sm.jpg" width="300" vspace="16"/>
+### 2. Style image
+<img src="https://github.com/skinjester/visual-strategies/blob/master/06-klimt-sm.jpg" width="300" vspace="16"/>
 
-### 3. The render script
-This batch file automates the setup and rendering of neural style transfer images. We'll open this script and edit the file names to match the images we use. 
+### 3. Render script
+This batch file automates the setup and rendering of neural style transfer images. No programming experience is required. Instead, we'll open this script and edit the file names to match the images we use. Later, as we work with personal styling we'll change some parameter values to see the effect on the outcome. 
 
 ```Shell
 # Replace this with the filename of your content image
@@ -51,6 +51,6 @@ STYLE_SCALE=0.7     # default = 1.0 | range 0.1 to 2.0
 ### other stuff... (hidden for clarity)
 ```
 ### The Output
-After running the script, the computer returns this<br><img src="https://github.com/skinjester/visual-strategies/blob/master/tharkibo.jpg" width="300" vspace="16"/><br>_by Thea Boodhoo @tharkibo_
+The server returns an image after completing the render script. Small renders take about a minute, so its easy to try new things. As an example, this pigeon style took 4 rounds of adjustments and evaluation before arriving at a final image. <br><img src="https://github.com/skinjester/visual-strategies/blob/master/tharkibo.jpg" width="300" vspace="16"/><br>_by Thea Boodhoo @tharkibo_
 
 
