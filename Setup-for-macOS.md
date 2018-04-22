@@ -80,14 +80,17 @@ FileZilla shows the files on the server in the panel on the right<br><img src="h
 You'll be sharing the server with other workshop participants, To keep everyone's work seperate you've been assigned a username.
 
 ## Find your user folder in FileZilla
-The contents of the server are listed in the panel on the right. The top section of that panel shows the directories on the server, the lower section shows the contents of the selected directory. By default, you start in the root folder. We can navigate from here to your user folder
+The contents of the server are listed in the panel on the right. The top section of that panel shows the directories on the server, the lower section shows the contents of the selected directory. By default, you start in the root folder. We can navigate from here to your user folder<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-root-folder.png" vspace="16"/>  
+
 1. in the lower panel, double-click the users directory
 2. double-click the folder with your username
 
-Inside your user folder you will see 2 folders. The pictures folder contains the images that neural-style works with. The server renders its output to the temp folder. Note that pictures inside the temp folder tend to be overwritten, so it's always a good idea to save pictures you want to keep to your laptop.
+Inside your user folder you will see 2 folders. The pictures folder contains the images that neural-style works with. The server renders its output to the temp folder. Note that pictures inside the temp folder tend to be overwritten, so it's always a good idea to save pictures you want to keep to your laptop.<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-user-folders.png" vspace="16"/>  
 
 ## Copy the pictures folder to your laptop
 It's easier to review and manage pictures on your laptop than on the server. We'll work with pictures locally and upload any changes or new material to the server.
+
+1. **Right-click** on the pictures folder and select **Download**
 
 
 ## Find your user folder in the Terminal
