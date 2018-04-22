@@ -24,7 +24,7 @@ The neural net takes its stylistic cues from this image<br><img src="https://git
 ### The render script
 This is a batch file which runs the neural-style algorithm upon the specified style and content images using specified parameters
 
-```
+```Shell
 #!/bin/bash
 # Welcome to Visual Strategies for Neural Artistic Style Transfer!
 # This script automates setup and rendering of neural style transfer imagery
