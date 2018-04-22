@@ -45,9 +45,9 @@ CONTENT_IMAGE=content-4.jpg
 STYLE_IMAGE=style-basket.jpg
 
 # Parameters
-STYLE_WEIGHT=8e3    # default = 5e2 | range 1e0 (1) - 10e5 (10000) 
-CONTENT_WEIGHT=2e3  # default = 5e0 | range 1e0 (1) - 10e5 (10000) 
-STYLE_SCALE=0.7     # default = 1.0 | range 0.1 - 2.0
+STYLE_WEIGHT=8e3    # default = 5e2 | range 1e0 (1) to 10e5 (10000) 
+CONTENT_WEIGHT=2e3  # default = 5e0 | range 1e0 (1) to 10e5 (10000) 
+STYLE_SCALE=0.7     # default = 1.0 | range 0.1 to 2.0
 
 ### other stuff... (hidden for clarity)
 ```
