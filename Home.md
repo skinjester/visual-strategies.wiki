@@ -22,14 +22,11 @@ This is the image to be styled<br><img src="https://github.com/skinjester/visual
 The neural net takes its stylistic cues from this image<br><img src="https://github.com/skinjester/visual-strategies/blob/master/06-klimt-sm.jpg" width="300" vspace="16"/>
 
 ### The render script
-This is a batch file which runs the neural-style algorithm upon the specified style and content images using specified parameters
+This is just a batch file which automates setup and rendering of neural style transfer images. You will 
 
 ```Shell
 #!/bin/bash
-# Welcome to Visual Strategies for Neural Artistic Style Transfer!
 # This script automates setup and rendering of neural style transfer imagery
-# using Justin Johnson's neural-style repository
-# https://github.com/jcjohnson/neural-style
 
 # Replace this with the filename of your content image
 CONTENT_IMAGE=content-4.jpg
