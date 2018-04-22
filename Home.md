@@ -47,7 +47,7 @@ STYLE_SCALE=0.7     # default = 1.0 | range 0.1 - 2.0
 
 ### other stuff... (hidden for clarity)
 ```
-
-Let's configure a workspace on our laptops to connect with the server. We'll need a way to transfer files, and we also need a way to run scripts. By the way, no programming experience is required. I've already written the render scripts, but you will need to edit them to use filenames of your own pictures.
+### Output
+After running the script, the computer returns this
 
 
