@@ -29,7 +29,7 @@ Before starting you'll need to setup a working environment.
 The server needs three **inputs** before it can synthesize an **output**:
 
 ### 1. Content image
-_The pigeon was cut out of an original photograph and placed on top of a white background, strategically biasing (distorting) the neural net's understanding of the image_
+The pigeon was cut out of an original photograph and placed on top of a white background, strategically biasing (distorting) the neural net's understanding of the image
 <br><img src="https://github.com/skinjester/visual-strategies/blob/master/pigeon2.jpg" width="300" vspace="16"/>
 
 ### 2. Style image
