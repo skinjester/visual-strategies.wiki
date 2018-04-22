@@ -10,7 +10,7 @@ Having done so, we will prepare a workspace and will be ready to make art.
 [Setup the Terminal](#setup-the-terminal)  
 [Prepare your workspace](#prepare-your-workspace)
 
-#Download the software  
+# Download the software  
 **Save the server access key to the Desktop:**  
 - Right click on the link below and choose _Save link as..._:  
 [synthetic_rsa.pem](http://skinjester.com/workshop/synthetic_rsa.pem)   
@@ -19,7 +19,7 @@ Having done so, we will prepare a workspace and will be ready to make art.
 - Right click on the link below and choose _Save link as..._   
 [FileZilla_3.32.0_macosx-x86.app.tar.bz2](https://dl1.cdn.filezilla-project.org/client/FileZilla_3.32.0_macosx-x86.app.tar.bz2)  
 
-#Install FileZilla  
+# Install FileZilla  
 1. Find the FileZilla installer on the Desktop and double-click<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-icon.png" vspace="16"/> 
 
 2. The application appears on the Desktop. Double-click to launch it<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-app-icon.png" vspace="16"/>
@@ -51,7 +51,7 @@ Having done so, we will prepare a workspace and will be ready to make art.
 ## You have connected to the server with FileZilla
 FileZilla shows the files on the server in the panel on the right<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-ui.png" vspace="16"/>     
 
-#Setup the Terminal
+# Setup the Terminal
 1. Find the Terminal utility by clicking the Search icon in the menu bar at the top right of your screen<br><img src="https://github.com/skinjester/visual-strategies/blob/master/search.png" vspace="16"/> 
 
 2. The search box appears<br><img src="https://github.com/skinjester/visual-strategies/blob/master/search-box.png" vspace="16"/> 
@@ -78,7 +78,7 @@ FileZilla shows the files on the server in the panel on the right<br><img src="h
 ## You have connected to the server with the Terminal  
 <img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-connected.png" vspace="16"/>  
 
-#Prepare your workspace  
+# Prepare your workspace  
 You'll be sharing the server with other workshop participants, To keep everyone's work seperate you've been assigned a username.
 
 ## Find your user folder in FileZilla
