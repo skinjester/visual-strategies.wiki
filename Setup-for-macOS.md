@@ -36,7 +36,7 @@ To connect with the server we will download
 5. From the program menu select **File > Site Manager**
 6. The Site Manager window opens. Click the **New Site** button
 7. Complete the following fields:
-    - **Host:** `ec2-35-167-188-17.us-west-2.compute.amazonaws.com` (copy this and paste into the field)
+    - **Host:** `ec2-35-167-240-54.us-west-2.compute.amazonaws.com' (copy this and paste into the field)
     - **Protocol:** SFTP
     - **Logon Type:** Normal
     - **User:** `ubuntu`
@@ -68,7 +68,7 @@ FileZilla shows the files on the server in the panel on the right<br><img src="h
     1. **Click** anywhere in the Terminal window
     1. **Right-click > Paste** then press **Enter** <br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-chmod.png" vspace="16"/>
 
-5. **Copy** this command `ssh -i "synthetic_rsa.pem" ubuntu@ec2-34-212-24-226.us-west-2.compute.amazonaws.com`
+5. **Copy** this command `ssh -i "synthetic_rsa.pem" ubuntu@ec2-35-167-240-54.us-west-2.compute.amazonaws.com`
     1. **Click** anywhere in the Terminal window
     1. **Right-click > Paste** then press **Enter**
     1. Type `yes` in response to the security warning that appears, then press **Enter** <br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-2.png" vspace="16"/>
