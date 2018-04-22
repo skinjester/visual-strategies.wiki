@@ -21,11 +21,10 @@ The [neural-style code](https://github.com/jcjohnson/neural-style) was written b
 
 ## Setup
 Before starting you'll need to setup a working environment.  
+- [Setup for macOS](https://github.com/skinjester/visual-strategies/wiki/Setup-for-macOS)    
+- [Setup for Windows](https://github.com/skinjester/visual-strategies/wiki/Setup-for-Windows)     
 
-[Setup for macOS](https://github.com/skinjester/visual-strategies/wiki/Setup-for-macOS)    
-[Setup for Windows](https://github.com/skinjester/visual-strategies/wiki/Setup-for-Windows)     
-
-# Getting Started  
+## Getting Started  
 The server needs three **inputs** before it can synthesize an **output**:
 
 ### 1. The content image
