@@ -49,5 +49,6 @@ STYLE_SCALE=0.7     # default = 1.0 | range 0.1 - 2.0
 ```
 ### Output
 After running the script, the computer returns this
+<img src="https://github.com/skinjester/visual-strategies/blob/master/tharkibo.jpg" width="300" vspace="16"/>
 
 
