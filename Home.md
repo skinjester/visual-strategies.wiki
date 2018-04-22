@@ -26,7 +26,7 @@ Before starting you'll need to setup a working environment.
 [Setup for Windows](https://github.com/skinjester/visual-strategies/wiki/Setup-for-Windows)     
 
 # Getting Started  
-The server needs three inputs before it can synthesize an output:
+The server needs three **inputs** before it can synthesize an **output**:
 
 ### 1. The content image
 This is the image to be styled (example)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/pigeon2.jpg" width="300" vspace="16"/><br>_The pigeon was cut out of an original photograph and placed on top of a white background, strategically biasing the neural net's understanding of the image)_
@@ -51,7 +51,7 @@ STYLE_SCALE=0.7     # default = 1.0 | range 0.1 - 2.0
 
 ### other stuff... (hidden for clarity)
 ```
-### Output
+### The Output
 After running the script, the computer returns this<br><img src="https://github.com/skinjester/visual-strategies/blob/master/tharkibo.jpg" width="300" vspace="16"/><br>_by Thea Boodhoo @tharkibo_
 
 
