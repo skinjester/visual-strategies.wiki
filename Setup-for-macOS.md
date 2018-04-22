@@ -3,6 +3,13 @@ To connect with the server we will download, install and configure:
 - **FileZilla,** an open source file transfer application. This provides a drag and drop interface for transferring files between the server and your laptop. 
 - **Terminal,** a built-in Apple utility which provides a command line interface for UNIX operating systems
 
+Having done so, we will prepare a workspace and will be ready to make art. 
+[Download the Software](#Download-the-software)
+
+Install FileZilla
+Setup the Terminal
+Prepare your workspace
+
 # Download the software  
 **Save the server access key to the Desktop:**  
 - Right click on the link below and choose _Save link as..._:  
