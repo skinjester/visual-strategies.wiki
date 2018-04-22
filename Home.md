@@ -18,7 +18,7 @@ Before starting you'll need to setup your laptop to interface with the rendering
 [Setup for macOS](https://github.com/skinjester/visual-strategies/wiki/Setup-for-macOS)    
 [Setup for Windows](https://github.com/skinjester/visual-strategies/wiki/Setup-for-Windows)     
 
-## Getting Started ##
+# Getting Started  
 The server needs three inputs before it can synthesize an output:
 
 ### The content image
@@ -48,7 +48,6 @@ STYLE_SCALE=0.7     # default = 1.0 | range 0.1 - 2.0
 ### other stuff... (hidden for clarity)
 ```
 ### Output
-After running the script, the computer returns this
-<img src="https://github.com/skinjester/visual-strategies/blob/master/tharkibo.jpg" width="300" vspace="16"/>
+After running the script, the computer returns this<br><img src="https://github.com/skinjester/visual-strategies/blob/master/tharkibo.jpg" width="300" vspace="16"/>
 
 
