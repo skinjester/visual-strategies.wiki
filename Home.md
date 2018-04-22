@@ -29,7 +29,7 @@ Before starting you'll need to setup a working environment.
 The server needs three **inputs** before it can synthesize an **output**:
 
 ### 1. The content image
-This is the image to be styled (example)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/pigeon2.jpg" width="300" vspace="16"/><br>_The pigeon was cut out of an original photograph and placed on top of a white background, strategically biasing the neural net's understanding of the image)_
+This is the image to be styled (example)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/pigeon2.jpg" width="300" vspace="16"/><br>_(The pigeon was cut out of an original photograph and placed on top of a white background, strategically biasing the neural net's understanding of the image)_
 
 ### 2. The style image
 The neural net takes its stylistic cues from this image (example)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/06-klimt-sm.jpg" width="300" vspace="16"/>
