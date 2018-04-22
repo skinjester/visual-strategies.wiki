@@ -29,7 +29,7 @@ To connect with the server we will download, install and configure:
     - Expand the folder, and launch **PuTTY**<br><img src="https://github.com/skinjester/visual-strategies/blob/master/windows-start-putty-2.png" vspace="16"/>   
 
 2. The Configuration Window opens. In the left panel, choose **Session** and complete the following fields: 
-    - **Host Name:** `ubuntu@ec2-35-167-188-17.us-west-2.compute.amazonaws.com`  
+    - **Host Name:** `ubuntu@ec2-35-167-240-54.us-west-2.compute.amazonaws.com`  
 (copy this and paste it into the text field)
     - **Port:** `22` 
     - **Connection type:** `SSH`<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-config-a.png" vspace="16"/>
@@ -64,7 +64,7 @@ The configuration window is replaced by a UNIX command line.<br><img src="https:
 5. From the program menu select **File > Site Manager**
 6. The Site Manager window opens. Click the **New Site** button
 7. Complete the following fields:
-    - **Host:** `ec2-35-167-188-17.us-west-2.compute.amazonaws.com` (copy this and paste into the field)
+    - **Host:** `ec2-35-167-240-54.us-west-2.compute.amazonaws.com` (copy this and paste into the field)
     - **Protocol:** SFTP
     - **Logon Type:** Normal
     - **User:** `ubuntu`
