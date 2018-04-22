@@ -26,35 +26,55 @@ This is a batch file which runs the neural-style algorithm upon the specified st
 
 ```
 #!/bin/bash
+# Welcome to Visual Strategies for Neural Artistic Style Transfer!
+# This script automates setup and rendering of neural style transfer imagery
+# using Justin Johnson's neural-style repository
+# https://github.com/jcjohnson/neural-style
+
 
 # Replace this with the filename of your content image
-CONTENT_IMAGE=radiometer.jpg
+# example:
+# CONTENT_IMAGE=yourimagename.jpg (or .png)
+
+CONTENT_IMAGE=content-4.jpg
 
 # Replace this with the filename of your style image
-STYLE_IMAGE=starry-2.jpg
+# example:
+# STYLE_IMAGE=yourimagename.jpg (or .png)
 
-# rendering parameters
-STYLE_WEIGHT=5e3 # default is 5e2 (500)
-CONTENT_WEIGHT=5e0 # default is 5e0 (5)
-STYLE_SCALE=1.1 # default is 1.0
-OUTPUT_SIZE=512 # default is 512
+STYLE_IMAGE=style-basket.jpg
 
-# housekeeping
+# Various parameters
+
+STYLE_WEIGHT=8e3    # default = 5e2 | range 1e0 (1) - 10e5 (10000) 
+CONTENT_WEIGHT=2e3  # default = 5e0 | range 1e0 (1) - 10e5 (10000) 
+STYLE_SCALE=0.7     # default = 1.0 | range 0.1 - 2.0
+
+
+#### SYSTEM ####
+# some housekeeping
+
 SCRIPT_NAME=`basename "$0"`
-IMAGE_PATH=./
-OUTPUT_IMAGE=${IMAGE_PATH}output/${SCRIPT_NAME%.*}.png
+IMAGE_PATH=./pictures/
+OUTPUT_IMAGE=./temp/${SCRIPT_NAME%.*}.png
+NEURALSTYLE=../../neural-style/
 
-# runs neural style w specified images and rendering parameters
-th neural_style.lua \
+# run neural style plz
+
+th ${NEURALSTYLE}neural_style.lua \
   -content_image $IMAGE_PATH$CONTENT_IMAGE \
   -style_image $IMAGE_PATH$STYLE_IMAGE \
-  -output_image $IMAGE_PATH$OUTPUT_IMAGE \
+  -output_image $OUTPUT_IMAGE \
+  -proto_file ${NEURALSTYLE}models/VGG_ILSVRC_19_layers_deploy.prototxt \
+  -model_file ${NEURALSTYLE}models/VGG_ILSVRC_19_layers.caffemodel \
+  -init image \
   -style_scale $STYLE_SCALE \
   -print_iter 100 \
   -content_weight $CONTENT_WEIGHT \
   -style_weight $STYLE_WEIGHT \
-  -image_size $OUTPUT_SIZE \
+  -image_size 512 \
   -tv_weight 0 \
+  -normalize_gradients \
   -backend cudnn -cudnn_autotune \
   -gpu 0 \
 ```
