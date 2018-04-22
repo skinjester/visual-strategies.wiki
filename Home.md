@@ -2,8 +2,7 @@
 
 ## Requirements: ##
 * Laptop running Windows or MacOS
-* A camera (phone or laptop camera ok)
-    - A way to transfer image files from your camera to your laptop
+* A camera (phone or laptop camera ok), and a way to transfer image files from your camera to your laptop
 * Image editing software — any application you are comfortable with, including mobile apps.
     - Photos (default Windows10 image viewer/editor)
     - Preview (default macOS image viewer/editor
@@ -12,9 +11,8 @@
     - Photos app (included with macOS)
     - Adobe Photoshop
     - Adobe Lightroom
-    
-
-* 5-6 personal images to get started with
+    - etc...
+* A few (3-7) personal images to get started with
 
 ## Background ##
 Neural artistic style transfer is a method for repainting images in the style of other images using a neural network. The algorithm is computationally intensive because it must be run about a thousand times to produce a decent picture. The bigger the picture, the longer this takes. In order to create rapidly, we'll run these computations on a remote graphics server.
@@ -22,7 +20,7 @@ Neural artistic style transfer is a method for repainting images in the style of
 The [neural-style code](https://github.com/jcjohnson/neural-style) was written by Justin Johnson, a PhD student in the Stanford Vision Lab. His work implements ideas described in the foundational paper, [A Neural Algorithm of Artistic Style](https://arxiv.org/abs/1508.06576) (Gatys, Ecker, Bethge, 1993). The "AI" for this workshop runs on an Amazon EC2 P3 server. This configuration is specific to this workshop and will only work for the time you're here. Ask me how to replicate this process at home if you're interested.
 
 ## Setup
-Before starting you'll need to setup your laptop to interface with the rendering server.  
+Before starting you'll need to setup a working environment.  
 
 [Setup for macOS](https://github.com/skinjester/visual-strategies/wiki/Setup-for-macOS)    
 [Setup for Windows](https://github.com/skinjester/visual-strategies/wiki/Setup-for-Windows)     
@@ -30,19 +28,16 @@ Before starting you'll need to setup your laptop to interface with the rendering
 # Getting Started  
 The server needs three inputs before it can synthesize an output:
 
-### The content image
-This is the image to be styled (example)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/pigeon2.jpg" width="300" vspace="16"/>
+### 1. The content image
+This is the image to be styled (example)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/pigeon2.jpg" width="300" vspace="16"/><br>_The pigeon was cut out of an original photograph and placed on top of a white background, strategically biasing the neural net's understanding of the image)_
 
-### The style image
+### 2. The style image
 The neural net takes its stylistic cues from this image (example)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/06-klimt-sm.jpg" width="300" vspace="16"/>
 
-### The render script
-This is just a batch file which automates setup and rendering of neural style transfer images. We'll open this script and edit the file names to match the images we use. 
+### 3. The render script
+This batch file automates the setup and rendering of neural style transfer images. We'll open this script and edit the file names to match the images we use. 
 
 ```Shell
-#!/bin/bash
-# This script automates setup and rendering of neural style transfer imagery
-
 # Replace this with the filename of your content image
 CONTENT_IMAGE=content-4.jpg
 
@@ -57,6 +52,6 @@ STYLE_SCALE=0.7     # default = 1.0 | range 0.1 - 2.0
 ### other stuff... (hidden for clarity)
 ```
 ### Output
-After running the script, the computer returns this<br><img src="https://github.com/skinjester/visual-strategies/blob/master/tharkibo.jpg" width="300" vspace="16"/>
+After running the script, the computer returns this<br><img src="https://github.com/skinjester/visual-strategies/blob/master/tharkibo.jpg" width="300" vspace="16"/><br>_by Thea Boodhoo @tharkibo_
 
 
