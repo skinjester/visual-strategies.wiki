@@ -3,8 +3,17 @@
 ## Requirements: ##
 * Laptop running Windows or MacOS
 * A camera (phone or laptop camera ok)
-* A way to transfer image files from your camera to your laptop
-* Image editing software (any suitable application you are comfortable with, mobile apps are also fine)
+    - A way to transfer image files from your camera to your laptop
+* Image editing software — any application you are comfortable with, including mobile apps.
+    - Photos (default Windows10 image viewer/editor)
+    - Preview (default macOS image viewer/editor
+    - Photos app (default iOS image viewer/editor)
+    - MSPaint (included with Windows) 
+    - Photos app (included with macOS)
+    - Adobe Photoshop
+    - Adobe Lightroom
+    
+
 * 5-6 personal images to get started with
 
 ## Background ##
