@@ -3,7 +3,7 @@ To connect with the server we will download, install and configure:
 - **PuTTY,** an open source terminal emulator. This provides a command prompt to the server which lets you start, stop and monitor the image rendering process. 
 - **FileZilla,** an open source file transfer application. This provides a drag and drop interface for transferring files between the server and your laptop. 
 
-## Download the software  
+# Download the software  
 **Save the server access key to the Desktop:**  
 - Right click on the link below and choose _Save link as..._:  
 [synthetic_rsa.ppk](http://skinjester.com/workshop/synthetic_rsa.ppk)   
@@ -16,13 +16,13 @@ To connect with the server we will download, install and configure:
 - Right click on the link below and choose _Save link as..._   
 [FileZilla_3.32.0_win64-setup.exe](https://dl2.cdn.filezilla-project.org/client/FileZilla_3.32.0_win64-setup.exe)  
 
-## Install PuTTY 
+# Install PuTTY 
 1. Find the PuTTY installer on the desktop and launch it<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-installer-icon.png" vspace="16"/> 
 
 2. Step through the installation process by pressing **Next**, etc…
 4. Press **Yes** when Windows asks _Do you want to allow this app to make changes to your PC?_<br><img src="https://github.com/skinjester/visual-strategies/blob/master/UAC-dialog-2.png" vspace="16"/>
 
-### Configure PuTTY  
+## Configure PuTTY  
 1. Locate the application on your computer.
     - Click **Start** <img src="https://github.com/skinjester/visual-strategies/blob/master/windows-icon-16px.png"/> and scroll through the list until you find the **PuTTY folder**<br><img src="https://github.com/skinjester/visual-strategies/blob/master/windows-start-putty.png" vspace="16"/>   
 
@@ -39,14 +39,14 @@ To connect with the server we will download, install and configure:
 
     - A file dialog opens. Navigate to the Desktop and select the **Server Key** (synthetic_rsa.ppk)<br><img src="https://github.com/skinjester/visual-strategies/blob/master/file-dialog-2.png" vspace="16"/>
 
-### Connect to the server   
+## Connect to the server with PuTTY   
 1. Click on the **Open** button at the bottom of the PuTTY window
 2. Click **Yes** in the security alert PuTTY displays<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-security-alert.png" vspace="16"/>
 
-**You have connected to the server**  
+## You have connected to the server with PuTTY  
 The configuration window is replaced by a UNIX command line.<br><img src="https://github.com/skinjester/visual-strategies/blob/master/cli-1.png" vspace="16"/>
 
-## Install FileZilla  
+# Install FileZilla  
 1. Find the FileZilla installer on the desktop and launch it<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-icon.png" vspace="16"/> 
 
 2. Press **Yes** when Windows asks _Do you want to allow this app to make changes to your PC?_<br><img src="https://github.com/skinjester/visual-strategies/blob/master/FileZilla-UAC.png" vspace="16"/>
@@ -54,7 +54,7 @@ The configuration window is replaced by a UNIX command line.<br><img src="https:
 3. Step through the installation process by pressing **Next**, etc…
 4. FileZilla launches when installation completes
 
-### Configure FileZilla  
+## Configure FileZilla  
 1. From the program menu select **Edit > Settings**
 2. In the Settings window select **Connections > SFTP**
 3. Click the **Add key file** button  
@@ -70,9 +70,9 @@ The configuration window is replaced by a UNIX command line.<br><img src="https:
     - **User:** `ubuntu`
     - **Password:** clear the default value so that this field is empty<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-site-manager.png" vspace="16"/>  
 
-### Connect to the server   
+## Connect to the server with FileZilla   
 1. Click the **Connect** button at the bottom of the Site Manager window
 2. Click **OK** in the security alert FileZilla raises when you first connect<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-unknown-host.png" vspace="16"/>
 
-**You have connected to the server**  
+## You have connected to the server with FileZilla  
 FileZilla shows the files on the server in the panel on the right<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-remote.png" vspace="16"/>
