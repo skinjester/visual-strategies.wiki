@@ -9,17 +9,13 @@
 - [Setup for MacOS](https://github.com/skinjester/visual-strategies/wiki/Setup-for-MacOS)
 - [Setup for Windows](https://github.com/skinjester/visual-strategies/wiki/Setup-for-Windows)
 
-# Strategies
-- Workflow
-- Parameters
-- Distortion
-- High-resolution output 
-
 # Activities
+- Learning the workflow
 - Create your first image
 - Choosing Content and Style
 - Changing the parameters
-- Manipulating the input 
+- Manipulating the input
+- Creating high-resolution output
 
 # [Reference](https://github.com/skinjester/visual-strategies/wiki/Reference)  
 # [Definitions](https://github.com/skinjester/visual-strategies/wiki/Definitions)<br><br>  
