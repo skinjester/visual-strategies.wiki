@@ -5,8 +5,9 @@
 
 # Strategies
 - Workflow
-- Changing the Parameters
-- Distorting the Input 
+- Parameters
+- Distortion
+- High-rez 
 
 # Examples
 - Example 1
