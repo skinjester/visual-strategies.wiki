@@ -5,8 +5,8 @@
 
 # Strategies
 - Workflow
-- Parameters
-- Distortion 
+- Changing the Parameters
+- Distorting the Input 
 
 # Examples
 - Example 1
