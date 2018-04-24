@@ -2,18 +2,7 @@
 
 ## Requirements: ##
 * Laptop running Windows or MacOS
-* A camera (phone or laptop camera ok), and a way to transfer image files from your camera to your laptop
-* Image editing software — any application you are comfortable with, including mobile apps.
-
-    - Photos (default Windows10 image viewer/editor)
-    - Preview (default macOS image viewer/editor
-    - Photos app (default iOS image viewer/editor)
-    - MSPaint (included with Windows) 
-    - Photos app (included with macOS)
-    - Adobe Photoshop
-    - Adobe Lightroom
-    - etc...
-* A few (3-7) personal images to get started with
+* Image editing software — any application you are comfortable with including mobile apps.
 
 ## Background ##
 Neural artistic style transfer is a method for repainting images in the style of other images using a neural network. The algorithm is computationally intensive because it must be run about a thousand times to produce a decent picture. The bigger the picture, the longer this takes. In order to create rapidly, we'll run these computations on a remote graphics server. Some images work better together than others. You'll learn how to recognize and manipulate images that cause the neural network to produce personal outcomes. 
