@@ -1,4 +1,10 @@
 # [Home](https://github.com/skinjester/visual-strategies/wiki)
+
+# Examples
+- Example 1
+- Example 2
+- Example 3
+
 # Setup
 - [Setup for MacOS](https://github.com/skinjester/visual-strategies/wiki/Setup-for-MacOS)
 - [Setup for Windows](https://github.com/skinjester/visual-strategies/wiki/Setup-for-Windows)
@@ -7,12 +13,13 @@
 - Workflow
 - Parameters
 - Distortion
-- High-rez 
+- High-resolution output 
 
-# Examples
-- Example 1
-- Example 2
-- Example 3
+# Activities
+- Create your first image
+- Choosing Content and Style
+- Changing the parameters
+- Manipulating the input 
 
 # [Reference](https://github.com/skinjester/visual-strategies/wiki/Reference)  
 # [Definitions](https://github.com/skinjester/visual-strategies/wiki/Definitions)<br><br>  
