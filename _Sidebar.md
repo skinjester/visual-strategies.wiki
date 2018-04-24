@@ -12,10 +12,10 @@
 # Activities
 - Learning the workflow
 - Create your first image
-- Choosing Content and Style
+- Choosing content and style
 - Changing the parameters
-- Manipulating the input
-- Creating high-resolution output
+- Manipulating input
+- High-resolution output
 
 # [Reference](https://github.com/skinjester/visual-strategies/wiki/Reference)  
 # [Definitions](https://github.com/skinjester/visual-strategies/wiki/Definitions)<br><br>  
