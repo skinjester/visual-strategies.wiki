@@ -15,8 +15,10 @@ The contents of the server are listed in the panel on the right. The top section
 1. In the left panel, navigate to your Desktop folder and select it.
     - **macOS:** this is found at **Users > _yourmacosusername_ > Desktop**
     - **Windows:** in most cases you can scroll to the top of the panel and click on the Desktop folder. Otherwise full path to this location is usually **C: > Users > _yourwindowsusername_ > Desktop**
-2. In the right panel, select your user folder
-3. Right-click your user folder and select Download
+2. In the upper-right panel, expand the **ubuntu** folder to show the other folders inside
+3. Expand the **users** folder to show a list of individual user folders
+4. Select the user folder matching your assigned username
+5. Right click on your user folder and select Download
 4. The file transfer will begin, in a moment you will see a copy of your user folder appear on the Desktop
 Inside your user folder you will see 2 folders. The pictures folder contains the images that neural-style works with. The server renders its output to the temp folder. Note that pictures inside the temp folder tend to be overwritten, so it's always a good idea to save pictures you want to keep to your laptop.<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-user-folders.png" vspace="16"/>  
 
