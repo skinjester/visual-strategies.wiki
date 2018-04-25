@@ -45,5 +45,7 @@ cd username
 ```shell
 ll
 ```
-<img src="https://github.com/skinjester/visual-strategies/blob/master/cli-user-folder-2.png" vspace="16"/>  
+<img src="https://github.com/skinjester/visual-strategies/blob/master/cli-user-folder-2.png" vspace="16"/> 
 
+# Workspace preparation completed
+You are now ready to [Create your first image](https://github.com/skinjester/visual-strategies/wiki/Create-your-first-image)
