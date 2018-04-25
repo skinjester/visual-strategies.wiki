@@ -1,8 +1,8 @@
 # Your username
 
 All workshop participants have been assigned a username. This username corresponds with a user folder on the server.
-1. First we will copy your (remote) user folder from the server to the Desktop. Viewing, editing and creation of files will take place locally on your laptop. When ready to render new images, you will upload the relevant files from your laptop to your (remote) user folder.
-2. Then we will navigate to your user folder with the Terminal, which will allow you to execute the rendering scripts the machine needs to start painting.
+1. We will copy your (remote) user folder from the server to the Desktop. Viewing, editing and creation of files will take place locally on your laptop. When ready to render new images, you will upload the relevant files from your laptop to your (remote) user folder.
+2. We will navigate to your user folder in the Terminal window, which allows you to execute the rendering scripts inside.
 
 # Locate the Desktop in Filezilla
 1. In the upper-left panel, navigate to your Desktop folder and select it.
