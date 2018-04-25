@@ -7,7 +7,8 @@ All workshop participants have been assigned a username. This username correspon
 # Locate the Desktop in Filezilla
 1. In the upper-left panel, navigate to your Desktop folder and select it.
     - **macOS:** this is found at **Users > _yourmacosusername_ > Desktop**
-    - **Windows:** in most cases you can scroll to the top of the panel and just click on the Desktop folder shown there. Otherwise full path to your Desktop is typically **C: > Users > _yourwindowsusername_ > Desktop**
+    - **Windows:** in most cases you can scroll to the top of the panel and just click on the Desktop folder shown there.
+        - The full path to your Desktop is typically **C: > Users > _yourwindowsusername_ > Desktop**
 
 # Find your remote user folder in FileZilla
 
