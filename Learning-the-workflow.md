@@ -1,9 +1,24 @@
-# Copy your user folder to the desktop from the server using FileZilla
-1. In the left panel, navigate to your Desktop folder and select it.
-    - **macOS:** this is found at **Users > _yourmacosusername_ > Desktop**
-    - **Windows:** in most cases you can scroll to the top of the panel and click on the Desktop folder. Otherwise full path to this location is usually **C: > Users > _yourwindowsusername_ > Desktop**
-2. In the right panel, select your user folder
-3. Right-click your user folder and select Download
-4. The file transfer will begin, in a moment you will see a copy of your user folder appear on the Desktop
+The idea behind this workflow is that any changes made locally (on the Desktop) must be uploaded to the server in order to render them and see the outcome. 
+ 
+There are two user folders:
+1. Your **local user folder** is your primary workspace. In it you can view, edit and create new files. Whenever you make changes to the local user folder, you must upload those changes to the remote user folder where they are managed by the server.
+2. The **remote user folder** contains information the server needs to render images. It also contains temporary folders where output from each rendering job is stored. It is recommended that you download these temporary output folders to your desktop so you don't lose anything. Once they are on the Desktop, you may want to give these folders more descriptive names.
 
-We will view, edit and create files in the user folder that was copied to the Desktop. This is our work area. When ready, we will upload files to the server by dragging them from the desktop into FileZilla.
+Inside this user folder you will see 3 folders and a couple of files.
+- **pictures:** contains Content and Style images. Several samples are provided to get you started.
+- **temp:** contains rendered output. At the moment, this is empty as we haven't yet rendered anything.
+- **etc:** ignore
+- **render-512.sh:** this script renders 512px images (measured on the long side)
+- **render-2048.sh:** this script renders 2048px images (measured on the long side) 
+
+You will be working with 2 different kinds of files; images and scripts.
+Images:
+- Content images
+- Style images
+
+I've provided content and style image samples to help get you started.
+
+Scripts:
+- render-512.sh
+
+
