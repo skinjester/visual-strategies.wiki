@@ -11,7 +11,7 @@
 - [Prepare your workspace](https://github.com/skinjester/visual-strategies/wiki/Prepare-your-workspace)
 
 # Activities
-- Create your first image
+- [Create your first image](https://github.com/skinjester/visual-strategies/wiki/Create-your-first-image)
 - [Learning the workflow](https://github.com/skinjester/visual-strategies/wiki/Learning-the-workflow)
 - Choosing content and style
 - Changing the parameters
