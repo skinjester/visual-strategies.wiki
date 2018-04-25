@@ -1,4 +1,6 @@
-All workshop participants have been assigned a username. This username corresponds with a user folder on the server. Now we will copy this user folder to the Desktop. Viewing, editing and creation of files (images and scripts) will take place on your laptop. When ready to render images, you will upload the relevant files from your laptop back to the server.
+# Your username
+
+All workshop participants have been assigned a username. This username corresponds with a user folder on the server. First we will copy your user folder from the server to the Desktop. Viewing, editing and creation of files (images and scripts) will take place on your laptop. When ready to render images, you will upload the relevant files from your laptop back to the server.
 
 # Find your user folder in FileZilla
 
