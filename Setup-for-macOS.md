@@ -77,6 +77,8 @@ FileZilla shows the files on the server in the panel on the right<br><img src="h
 <img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-connected.png" vspace="16"/>  
 
 # Prepare your workspace  
+You are now ready to [Prepare your workspace]{https://github.com/skinjester/visual-strategies/wiki/Learning-the-workflow}
+
 You'll be sharing the server with other workshop participants, To keep everyone's work seperate you've been assigned a username.
 
 ## Find your user folder in FileZilla
