@@ -1,9 +1,8 @@
 # Hello World
-We will run the `render-512.sh` rendering script using the default **Content** and **Style** images. In other words, we will create a new image where (A) is redrawn in the style of (B)
+We will run the `render-512.sh` rendering script using the default **Content** and **Style** images. In other words, we will create a new image where `content-1.jpg` is redrawn in the style of `style-basket.jpg`
 
-A | B
-:-------------------------:|:-------------------------:
 content-1.jpg | style-basket.jpg
+:-------------------------:|:-------------------------:
 <img src="https://github.com/skinjester/visual-strategies/blob/master/content-1.jpg" width='320' vspace="16"/>  |  <img src="https://github.com/skinjester/visual-strategies/blob/master/style-basket.jpg" width='320' vspace="16"/>
 
 # Go to the Terminal
