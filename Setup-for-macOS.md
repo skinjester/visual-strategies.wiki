@@ -76,5 +76,5 @@ FileZilla shows the files on the server in the panel on the right<br><img src="h
 ## You have connected to the server with the Terminal  
 <img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-connected.png" vspace="16"/>  
 
-# Prepare your workspace  
+# Setup completed  
 You are now ready to [Prepare your workspace](https://github.com/skinjester/visual-strategies/wiki/Prepare-your-workspace)
