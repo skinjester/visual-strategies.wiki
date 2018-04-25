@@ -31,8 +31,7 @@ The file transfer begins; in a moment you will see a local copy of your user fol
 - **render-2048.sh:** this script renders 2048px images (measured on the long side)
 
 # Locate your (remote) user folder in the Terminal
-The Terminal is used to launch rendering scripts. You'll need to point it to your (remote) user folder so it can work with your content.
-
+The Terminal is used to launch rendering scripts. You'll need to point it to your (remote) user folder so it can work with your content.<br><img src="https://github.com/skinjester/visual-strategies/blob/master/cli-ui-1.png" vspace="16"/> 
 1. **Click** anywhere inside the Terminal window to make it active
 2. **Type** this command:
 ```shell
