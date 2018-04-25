@@ -4,7 +4,12 @@ All workshop participants have been assigned a username. This username correspon
 1. First we will copy your user folder from the server to the Desktop. Viewing, editing and creation of files (images and scripts) will take place on your laptop. When ready to render images, you will upload the relevant files from your laptop back to the server.
 2. Then we will navigate to your user folder with the Terminal, which will allow you to execute the rendering scripts the machine needs to start painting.
 
-# Find your user folder in FileZilla
+# Locate the Desktop in Filezilla
+1. In the upper-left panel, navigate to your Desktop folder and select it.
+    - **macOS:** this is found at **Users > _yourmacosusername_ > Desktop**
+    - **Windows:** in most cases you can scroll to the top of the panel and just click on the Desktop folder shown there. Otherwise full path to your Desktop is typically **C: > Users > _yourwindowsusername_ > Desktop**
+
+# Find your remote user folder in FileZilla
 
 The contents of the server are listed in the panel on the right. The top section of that panel shows the directories on the server, the lower section shows the contents of the selected directory. By default, you start in the root folder (named ubuntu). We can navigate from here to your user folder<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-root-folder.png" vspace="16"/>  
 
