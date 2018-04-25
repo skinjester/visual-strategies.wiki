@@ -1,10 +1,12 @@
 # Your username
 
-All workshop participants have been assigned a username. This username corresponds with a user folder on the server. First we will copy your user folder from the server to the Desktop. Viewing, editing and creation of files (images and scripts) will take place on your laptop. When ready to render images, you will upload the relevant files from your laptop back to the server. Then we will navigate to your user folder with the Terminal, which will allow you to execute the rendering scripts the machine needs to start painting.
+All workshop participants have been assigned a username. This username corresponds with a user folder on the server.
+1. First we will copy your user folder from the server to the Desktop. Viewing, editing and creation of files (images and scripts) will take place on your laptop. When ready to render images, you will upload the relevant files from your laptop back to the server.
+2. Then we will navigate to your user folder with the Terminal, which will allow you to execute the rendering scripts the machine needs to start painting.
 
 # Find your user folder in FileZilla
 
-The contents of the server are listed in the panel on the right. The top section of that panel shows the directories on the server, the lower section shows the contents of the selected directory. By default, you start in the root folder. We can navigate from here to your user folder<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-root-folder.png" vspace="16"/>  
+The contents of the server are listed in the panel on the right. The top section of that panel shows the directories on the server, the lower section shows the contents of the selected directory. By default, you start in the root folder (named ubuntu). We can navigate from here to your user folder<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-root-folder.png" vspace="16"/>  
 
 1. in the lower panel, **Double-click** the users directory
 2. **Double-click** the folder with your username
