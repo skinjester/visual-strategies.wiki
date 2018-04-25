@@ -10,7 +10,7 @@
 - [Setup for Windows](https://github.com/skinjester/visual-strategies/wiki/Setup-for-Windows)
 
 # Activities
-- Learning the workflow
+- [Learning the workflow](https://github.com/skinjester/visual-strategies/wiki/Learning-the-workflow)
 - Create your first image
 - Choosing content and style
 - Changing the parameters
