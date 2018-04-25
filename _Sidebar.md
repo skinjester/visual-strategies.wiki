@@ -8,7 +8,7 @@
 # Setup
 - [Setup for MacOS](https://github.com/skinjester/visual-strategies/wiki/Setup-for-MacOS)
 - [Setup for Windows](https://github.com/skinjester/visual-strategies/wiki/Setup-for-Windows)
-- Prepare your workspace
+- [Prepare your workspace](https://github.com/skinjester/visual-strategies/wiki/Prepare-your-workspace)
 
 # Activities
 - [Learning the workflow](https://github.com/skinjester/visual-strategies/wiki/Learning-the-workflow)
