@@ -1,11 +1,12 @@
 # Hello World
-We will run the `render-512.sh` rendering script using its default Style and Content images.
+We will run the `render-512.sh` rendering script using the default Content and Style images.
 
-<p style="display:inline-block"><img src="https://github.com/skinjester/visual-strategies/blob/master/content-1.jpg" width='300' vspace="16"/><br>
-content-1.jpg</p>
 
-<p style="display:inline-block"><img src="https://github.com/skinjester/visual-strategies/blob/master/style-basket.jpg" width='300' vspace="16"/><br>
-style-basket.jpg</p>
+Default Content         |  Default Style
+:-------------------------:|:-------------------------:
+<img src="https://github.com/skinjester/visual-strategies/blob/master/content-1.jpg" width='200' vspace="16"/>  |  <img src="https://github.com/skinjester/visual-strategies/blob/master/style-basket.jpg" width='200' vspace="16"/> . 
+
+
 
 # Go to the Terminal
 <img src="https://github.com/skinjester/visual-strategies/blob/master/cli-ui-1.png" vspace="16"/> 
