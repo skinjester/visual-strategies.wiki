@@ -37,7 +37,7 @@ The Terminal is used to launch rendering scripts. You'll need to point it to you
 ```shell
 cd users
 ```
-3. **Type** this command, replacing username with the username you were given:<br>_For example, if your username is **tiger**, you should type:_ `cd tiger`  
+3. Now **type** this command, replacing username with the username you were given:<br>_For example, if your username is **tiger**, you should type:_ `cd tiger`  
 ```shell
 cd username
 ```
