@@ -4,7 +4,7 @@ We will run the `render-512.sh` rendering script using the default Content and S
 
 Default Content         |  Default Style
 :-------------------------:|:-------------------------:
-<img src="https://github.com/skinjester/visual-strategies/blob/master/content-1.jpg" width='200' vspace="16"/>  |  <img src="https://github.com/skinjester/visual-strategies/blob/master/style-basket.jpg" width='200' vspace="16"/> . 
+<img src="https://github.com/skinjester/visual-strategies/blob/master/content-1.jpg" width='320' vspace="16"/>  |  <img src="https://github.com/skinjester/visual-strategies/blob/master/style-basket.jpg" width='320' vspace="16"/> . 
 
 
 
