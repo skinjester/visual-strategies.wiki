@@ -46,5 +46,5 @@ cd username
 ```shell
 ll
 ```
-<img src="https://github.com/skinjester/visual-strategies/blob/master/cli-user-folder.png" vspace="16"/>  
+<img src="https://github.com/skinjester/visual-strategies/blob/master/cli-user-folder-2.png" vspace="16"/>  
 
