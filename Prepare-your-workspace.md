@@ -10,7 +10,7 @@ All workshop participants have been assigned a username. This username correspon
     - **Windows:** in most cases you can scroll to the top of the panel and just click on the Desktop folder shown there.
         - The full path to your Windows Desktop is typically **C: > Users > _yourwindowsusername_ > Desktop**
 
-# Find your remote user folder in FileZilla
+# Locate your remote user folder in FileZilla
 
 The contents of the server are listed in the panel on the right. The top section of that panel shows the directories on the server, the lower section shows the contents of the selected directory. By default, you start in the root folder (named ubuntu). We can navigate from here to your user folder<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-root-folder.png" vspace="16"/>  
 
