@@ -1,13 +1,19 @@
 # Your username
 
 All workshop participants have been assigned a username. This username corresponds with a user folder on the server.
-1. We will copy your (remote) user folder from the server to the Desktop. Viewing, editing and creation of files will take place locally on your laptop. When ready to render new images, you will upload the relevant files from your laptop to your (remote) user folder.
+1. Using FileZilla you will copy your (remote) user folder from the server to the Desktop. Viewing, editing and creation of files will take place locally on your laptop. When ready to render new images, you will upload the relevant files from your laptop to your (remote) user folder.
 2. We will navigate to your (remote) user folder in the Terminal window, which allows you to execute the rendering scripts inside.
 
 # FileZilla user interface
-content-1.jpg | style-basket.jpg
-:-------------------------:|:-------------------------:
-<img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos1.png" width='320' vspace="16"/>  |  <img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-windows.png" width='320' vspace="16"/>
+Your FileZilla window should resemble the screenshots below
+1. Left panel shows your Desktop
+2. Right panel shows your (remote) user folder
+
+## macOS
+<img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos1.png" vspace="16"/>
+
+## Windows
+<img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-windows.png" vspace="16"/>
 
 # Locate the Desktop in Filezilla
 1. In the upper-left panel, navigate to your Desktop folder and select it.
