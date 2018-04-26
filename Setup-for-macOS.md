@@ -1,8 +1,3 @@
-[Download the Software](#download-the-software)   
-[Install FileZilla](#install-filezilla)  
-[Setup the Terminal](#setup-the-terminal)  
-[Prepare your workspace](#prepare-your-workspace)
-
 # Download the software
 To connect with the server we will download
 - A **server access key**, which serves as a kind of password for logging in to the server.
