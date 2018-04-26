@@ -4,6 +4,11 @@ All workshop participants have been assigned a username. This username correspon
 1. We will copy your (remote) user folder from the server to the Desktop. Viewing, editing and creation of files will take place locally on your laptop. When ready to render new images, you will upload the relevant files from your laptop to your (remote) user folder.
 2. We will navigate to your (remote) user folder in the Terminal window, which allows you to execute the rendering scripts inside.
 
+# FileZilla user interface
+content-1.jpg | style-basket.jpg
+:-------------------------:|:-------------------------:
+<img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos1.png" width='320' vspace="16"/>  |  <img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-windows.png" width='320' vspace="16"/>
+
 # Locate the Desktop in Filezilla
 1. In the upper-left panel, navigate to your Desktop folder and select it.
     - **macOS:** this is found at **Users > _yourmacosusername_ > Desktop**
@@ -12,7 +17,7 @@ All workshop participants have been assigned a username. This username correspon
 
 # Locate your remote user folder in FileZilla
 
-The contents of the server are listed in the panel on the right. The top section of that panel shows the directories on the server, the lower section shows the contents of the selected directory. By default, you start in the root folder (named **ubuntu**). We can navigate from here to your user folder<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-root-folder.png" vspace="16"/>  
+The contents of the server are listed in the panel on the right. The top section of that panel shows the directories on the server, the lower section shows the contents of the selected directory. By default, you start in the root folder (named **ubuntu**). We can navigate from here to your user folder  
 
 1. In the upper-right panel, **Double-click** to expand the **ubuntu** folder
 2. **Double-click** to expand the **users** folder, which will show the list of individual user folders
