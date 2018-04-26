@@ -16,9 +16,9 @@ Your FileZilla window will resemble these screenshots after completing the steps
 <img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-windows.png" vspace="16"/>
 
 # Locate the Desktop in Filezilla
-1. In the upper-left panel, navigate to your Desktop folder and select it.
+1. In the upper-left panel, navigate to your Desktop folder and **select** it.
     - **macOS:** this is found at **Users > _yourmacosusername_ > Desktop**
-    - **Windows:** in most cases you can scroll to the top of the panel and select the Desktop folder
+    - **Windows:** in most cases you can scroll to the top of the panel and **select** the Desktop folder
         - The full path to your Windows Desktop is typically **C: > Users > _yourwindowsusername_ > Desktop**
 
 # Locate your remote user folder in FileZilla
@@ -31,8 +31,8 @@ The contents of the server are listed in the panel on the right. The top section
 # Copy your user folder to the Desktop
 
 1. Take a look at the left-panel to verify that it's showing your **Desktop.** 
-1. In the right-panel select the user folder matching your assigned username
-2. **Right-click** on your user folder and select **Download**
+1. In the right-panel **select** the user folder matching your assigned username
+2. **Right-click > Download ** your user folder
 
 The file transfer begins; in a moment you will see a local copy of your user folder appear on the Desktop. Inside this user folder you will see 3 folders and a couple of files.
 - **pictures:** contains Content and Style images. Several samples are provided to get you started.
