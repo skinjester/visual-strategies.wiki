@@ -58,5 +58,7 @@ The rendering process starts again. When it completes, go back to FileZilla
 # Repeat the process with a new style image
 Continue working with the **render-512.sh** script previously opened in your Text Editor. This time, choose a different style image and replace the appropriate file name in the script (the default content image is named **style-basket.jpg**)
 
+<img src="https://github.com/skinjester/visual-strategies/blob/master/text-edit-2.png" vspace="16"/>
 
 # Choosing content and style completed
+You are now ready to [Change the parameters](https://github.com/skinjester/visual-strategies/wiki/Changing-the-parameters)
