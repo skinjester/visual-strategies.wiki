@@ -23,7 +23,22 @@ Inside this user folder you will see 3 folders and a couple of files.
 - Style images
 
 ## Scripts
-Here is the content of the **render-512.sh** script. It's really just a macro to automate neural-style processing. Most of it doesn't need to be touched.
+Here is the **render-512.sh** script. It's really just a macro to automate neural-style processing.Scripts are opened in a text editor. Your OS will default to its built-in text editor if you haven't previously installed a different one. Most of this script doesn't need to be touched. The values of interest are here:
+
+```shell
+# Replace this with the filename of your content image
+CONTENT_IMAGE=content-1.jpg
+
+# Replace this with the filename of your style image
+STYLE_IMAGE=style-basket.jpg
+
+# Parameters
+STYLE_WEIGHT=12e3   # default = 5e2 | range 1e0 (1) - 10e5 (10000) 
+CONTENT_WEIGHT=3e3  # default = 5e0 | range 1e0 (1) - 10e5 (10000) 
+STYLE_SCALE=0.7     # default = 1.0 | range 0.1 - 2.0
+```
+
+Here is a full listing of the script for comparison:
  
 ```shell
 #!/bin/bash
@@ -87,21 +102,6 @@ th ${NEURALSTYLE}neural_style.lua \
   -gpu $GPU_ID \
 
 printf "**** user:%s path:%s finished:%s\n" $USER_NAME $OUTPUT_PATH ${OUTPUT_FILENAME%.*} 
-```
-
-Scripts are opened in a text editor. Your OS will default to its built-in text editor if you haven't previously installed a different one. The values in this script that can be edited are here:
-
-```shell
-# Replace this with the filename of your content image
-CONTENT_IMAGE=content-1.jpg
-
-# Replace this with the filename of your style image
-STYLE_IMAGE=style-basket.jpg
-
-# Parameters
-STYLE_WEIGHT=12e3   # default = 5e2 | range 1e0 (1) - 10e5 (10000) 
-CONTENT_WEIGHT=3e3  # default = 5e0 | range 1e0 (1) - 10e5 (10000) 
-STYLE_SCALE=0.7     # default = 1.0 | range 0.1 - 2.0
 ```
 
 
