@@ -16,7 +16,7 @@ Inside this user folder you will see 3 folders and a couple of files.
 - **render-512.sh:** this script renders 512px images (measured on the long side)
 - **render-2048.sh:** this script renders 2048px images (measured on the long side) 
 
-# You will work with 2 different kinds of files; images and scripts.
+# You work with 2 different kinds of files; images and scripts.
 
 **Images:**
 - Content images
