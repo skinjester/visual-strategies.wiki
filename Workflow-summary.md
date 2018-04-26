@@ -9,7 +9,7 @@ Your **local user folder** is your primary workspace. In it you can view, edit a
 The **remote user folder** contains information the server needs to render images. It also contains temporary folders where output from each rendering job is stored.
 - It is recommended that you download these temporary output folders to your Desktop so you don't lose anything.
 
-Within either user folder there are three folders and a couple of files.
+Within either user folder (local/remote) there are three folders and a couple of files.
 - **pictures:** contains Content and Style images. Several samples are provided to get you started
 - **temp:** contains rendered output
 - **etc:** ignore
