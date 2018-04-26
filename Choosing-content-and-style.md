@@ -33,7 +33,7 @@ CONTENT_IMAGE=content-2.jpg
 4. **Save** the file. This will overwrite the previous version.
 
 # Upload the edited script to the server with FileZilla
-The change you made to the script is still in your Desktop user folder. You'll need to upload this script to the server so that when you run the script it will use the new content image.<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-drag-drop.png" vspace="16"/>
+The change you made to the script is still in your Desktop user folder. You need to upload this script to the server so that when you run the script it will use the new content image.<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-drag-drop.png" vspace="16"/>
 1. Confirm that FileZilla's right-panel is showing your user folder 
 2. Drag the render-512.sh script from your Desktop user folder into any blank part of the lower-right panel
 3. FileZilla will mention **Target file already exists**, click **OK** to overwite the file
