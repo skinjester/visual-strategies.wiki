@@ -15,6 +15,22 @@ Select **render-512.sh** then **Right-click > Open With** to see what applicatio
 <br><img src="https://github.com/skinjester/visual-strategies/blob/master/win-texteditor-3.png" width="300" vspace="16"/>
 
 # Change the Content Image
+Review the images in the pictures folder inside your user folder on the Desktop and make note of the file names (the **render-512.sh** script uses **content-1.jpg** as the default content image)
+1. Choose a different image to replace the default.
+
+<img src="https://github.com/skinjester/visual-strategies/blob/master/text-edit-1.png" vspace="16"/>
+
+2. Look for the lines in the script stating:
+```shell
+# Replace this with the filename of your content image
+CONTENT_IMAGE=content-1.jpg
+```
+3. Replace the default file name with the new file name:
+    - If the filename of the replacement image is **content-2.jpg,** you would type:
+```shell
+# Replace this with the filename of your content image
+CONTENT_IMAGE=content-2.jpg
+```
 # Upload the edited script to the server with FileZilla
 # Render
 <img src="https://github.com/skinjester/visual-strategies/blob/master/cli-ui-1.png" vspace="16"/> 
