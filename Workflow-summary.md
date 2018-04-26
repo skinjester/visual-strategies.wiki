@@ -117,7 +117,27 @@ printf "**** user:%s path:%s finished:%s\n" $USER_NAME $OUTPUT_PATH ${OUTPUT_FIL
 ```
 
 # Transferring output from the server to the Desktop
-We use FileZilla to transfer the output from the server to the Desktop where we can store it and more easily view it. The output of the server is volatile and goes away when the server is shutdown, so anything you want to keep must be downloaded to your laptop.
+We use FileZilla to transfer the output from the server to the Desktop where we can store it and more easily view it. The output of the server is volatile and goes away when the server is shutdown, so anything you want to keep must be downloaded to your laptop. 
+
+1. In the right-panel click on your user folder
+2. Press the **F5** key to refresh the file listing (every time changes have been made to the server, we must refresh the view so that FileZilla knows to update the listing) 
+3. **Select** the **temp** folder inside your user folder
+4. **Right-click > Download** the **temp** folder to your Desktop
+    - you can also drag the **temp** folder into the lower-left panel
+
+The temp folder will appear on your Desktop shortly. Open it and view the files within. You will notice that several images have been rendered.
+- **render-512.png:** this is the fully rendered image after 1000 iterations of _neural-style_
+- **render-512_###.png:** these are the intermediate results, saved every 100 iterations
+
+# FileZilla Left & Right panels
+- Folders and files on your laptop are shown in the left-panel
+- Folders and files on the server are shown in the right-panel
+
+## macOS
+<img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos1.png" vspace="16"/>
+
+## Windows
+<img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-windows.png" vspace="16"/>
 
 1. In the right-panel click on your user folder
 2. Press the **F5** key to refresh the file listing (every time changes have been made to the server, we must refresh the view so that FileZilla knows to update the listing) 
