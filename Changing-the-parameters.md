@@ -27,9 +27,8 @@ as shown in this example where we port the style of [Picasso's 1907 self-portrai
 ### Style Scale
 
 By resizing the style image before extracting style features, we can control the types of artistic
-features that are transfered from the style image; you can control this behavior with the `-style_scale` flag.
-Below we see three examples of rendering the Golden Gate Bridge in the style of The Starry Night.
-From left to right, `-style_scale` is 2.0, 1.0, and 0.5.
+features that are transfered from the style image. Below we see three examples of rendering the Golden Gate Bridge in the style of The Starry Night.
+From left to right, `STYLE_SCALE` is 2.0, 1.0, and 0.5.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/jcjohnson/neural-style/master/examples/outputs/golden_gate_starry_scale2.png" height=175px>
