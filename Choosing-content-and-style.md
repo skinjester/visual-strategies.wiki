@@ -13,3 +13,28 @@ Select **render-512.sh** then **Right-click > Open With** to see what applicatio
 - If you don't already have a preferred text editor, open the script with **Notepad**<br><img src="https://github.com/skinjester/visual-strategies/blob/master/win-texteditor-1a.png" vspace="16"/>
 <br><img src="https://github.com/skinjester/visual-strategies/blob/master/win-texteditor-2a.png" vspace="16"/>
 <br><img src="https://github.com/skinjester/visual-strategies/blob/master/win-texteditor-3.png" vspace="16"/>
+
+# Change the Content Image
+# Upload the edited script to the server with FileZilla
+# Render
+<img src="https://github.com/skinjester/visual-strategies/blob/master/cli-ui-1.png" vspace="16"/> 
+
+1. **Click** anywhere inside the Terminal window to make it active
+2. Press the Up-Arrow key on your keyboard to automatically enter the previous command. The Terminal window displays:
+```shell
+./render-512.sh
+```
+3. Press **Enter**
+
+# Review
+The rendering process starts again. When it completes, go to FileZilla 
+1. In the right-panel click on your user folder
+2. Press the **F5** key to refresh the file listing
+    - The recent rendering job created a new output folder, named **01-temp**
+3. **Select** the **01-temp** folder
+4. **Right-click > Download** the **temp** folder to your Desktop
+
+# Repeat the process
+Continue working on the render-512.sh previously opened in your Text Editor. This time, choose a different style image
+
+# Choosing content and style completed
