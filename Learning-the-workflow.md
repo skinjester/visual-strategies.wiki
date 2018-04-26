@@ -1,24 +1,107 @@
-The idea behind this workflow is that any changes made locally (on the Desktop) must be uploaded to the server in order to render them and see the outcome. 
+1. Any changes made locally (on the Desktop) must be uploaded to the server in order to render them and generate output. 
+2. Any output from the server should be downloaded to the Desktop for review
+3. Whenever content on the server has changed (a file has been uploaded, or a rendering has been completed) you must refresh the file listing in FileZilla to view the changed material
+    - this is just a behavior of FileZilla itself, not the server
  
-There are two user folders:
-1. Your **local user folder** is your primary workspace. In it you can view, edit and create new files. Whenever you make changes to the local user folder, you must upload those changes to the remote user folder where they are managed by the server.
-2. The **remote user folder** contains information the server needs to render images. It also contains temporary folders where output from each rendering job is stored. It is recommended that you download these temporary output folders to your desktop so you don't lose anything. Once they are on the Desktop, you may want to give these folders more descriptive names.
+# There are two user folders:
+1. Your **local user folder** is your primary workspace. In it you can view, edit and create new files. Whenever you make changes to the **local user folder**, you must upload those changes to the **remote user folder** where they are managed by the server.
+2. The **remote user folder** contains information the server needs to render images. It also contains temporary folders where output from each rendering job is stored.
+    - It is recommended that you download these temporary output folders to your desktop so you don't lose anything.
+    - Once they are on the Desktop, you may want to give these folders more descriptive names.
 
 Inside this user folder you will see 3 folders and a couple of files.
-- **pictures:** contains Content and Style images. Several samples are provided to get you started.
-- **temp:** contains rendered output. At the moment, this is empty as we haven't yet rendered anything.
+- **pictures:** contains Content and Style images. Several samples are provided to get you started
+- **temp:** contains rendered output
 - **etc:** ignore
 - **render-512.sh:** this script renders 512px images (measured on the long side)
 - **render-2048.sh:** this script renders 2048px images (measured on the long side) 
 
-You will be working with 2 different kinds of files; images and scripts.
-Images:
+# You will work with 2 different kinds of files; images and scripts.
+
+**Images:**
 - Content images
 - Style images
 
-I've provided content and style image samples to help get you started.
+**Scripts:**
+This is the render-512.sh script. It's just a macro to automate neural-style processing. You will open these scripts in a text editor. Your OS will default to its built-in text editor if you haven't installed a different one already.
+ 
+```shell
+#!/bin/bash
+# Welcome to Visual Strategies for Neural Artistic Style Transfer!
+# This script automates setup and rendering of neural style transfer imagery
 
-Scripts:
-- render-512.sh
+# Replace this with the filename of your content image
+CONTENT_IMAGE=content-1.jpg
+
+# Replace this with the filename of your style image
+STYLE_IMAGE=style-basket.jpg
+
+# Parameters
+STYLE_WEIGHT=12e3   # default = 5e2 | range 1e0 (1) - 10e5 (10000) 
+CONTENT_WEIGHT=3e3  # default = 5e0 | range 1e0 (1) - 10e5 (10000) 
+STYLE_SCALE=0.7     # default = 1.0 | range 0.1 - 2.0
+
+# Housekeeping
+USER_NAME=dev
+GPU_ID=0
+SCRIPT_NAME=`basename "$0"`
+IMAGE_PATH=./pictures/
+ETC=./etc/
+NEURALSTYLE=../../neural-style/
+OUTPUT_PATHNAME=temp
+number=0
+
+# Generate output filename
+while test -e "$ETC$suffix${SCRIPT_NAME%.*}"; do
+    (( ++number ))
+    suffix="$( printf -- '%02d-' "$number" )"
+done
+OUTPUT_PATH=./$suffix$OUTPUT_PATHNAME/
+OUTPUT_FILENAME="$suffix${SCRIPT_NAME%.*}"
+OUTPUT_IMAGE=${OUTPUT_FILENAME%.*}.png
+touch "$ETC$OUTPUT_FILENAME"
+
+if [ -d "$OUTPUT_PATH" ]; then
+      echo 'directory exists'
+    else
+      mkdir $OUTPUT_PATH
+fi
+
+printf "**** user:%s GPU:%s path:%s rendering:%s\n" $USER_NAME $GPU_ID $OUTPUT_PATH ${OUTPUT_FILENAME%.*} 
+
+th ${NEURALSTYLE}neural_style.lua \
+  -content_image $IMAGE_PATH$CONTENT_IMAGE \
+  -style_image $IMAGE_PATH$STYLE_IMAGE \
+  -output_image $OUTPUT_PATH$OUTPUT_IMAGE \
+  -proto_file ${NEURALSTYLE}models/VGG_ILSVRC_19_layers_deploy.prototxt \
+  -model_file ${NEURALSTYLE}models/VGG_ILSVRC_19_layers.caffemodel \
+  -init image \
+  -style_scale $STYLE_SCALE \
+  -print_iter 100 \
+  -content_weight $CONTENT_WEIGHT \
+  -style_weight $STYLE_WEIGHT \
+  -image_size 512 \
+  -tv_weight 0 \
+  -normalize_gradients \
+  -backend cudnn -cudnn_autotune \
+  -gpu $GPU_ID \
+
+printf "**** user:%s path:%s finished:%s\n" $USER_NAME $OUTPUT_PATH ${OUTPUT_FILENAME%.*} 
+```
+
+The values in this script that we'll be editing are these:
+
+```shell
+# Replace this with the filename of your content image
+CONTENT_IMAGE=content-1.jpg
+
+# Replace this with the filename of your style image
+STYLE_IMAGE=style-basket.jpg
+
+# Parameters
+STYLE_WEIGHT=12e3   # default = 5e2 | range 1e0 (1) - 10e5 (10000) 
+CONTENT_WEIGHT=3e3  # default = 5e0 | range 1e0 (1) - 10e5 (10000) 
+STYLE_SCALE=0.7     # default = 1.0 | range 0.1 - 2.0
+```
 
 
