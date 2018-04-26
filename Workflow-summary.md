@@ -1,4 +1,3 @@
-# Summary
 1. Any changes made locally (on your Desktop) must be uploaded to the server in order to render them and generate output. 
 2. Any output from the server should be downloaded to your Desktop for storage and review.
 3. Whenever content on the server has changed (a file has been uploaded, a rendering has completed) you must refresh the file listing in FileZilla to view the changes.
