@@ -106,4 +106,14 @@ th ${NEURALSTYLE}neural_style.lua \
 printf "**** user:%s path:%s finished:%s\n" $USER_NAME $OUTPUT_PATH ${OUTPUT_FILENAME%.*} 
 ```
 
+# Rendering is initiated from the Terminal window
+1. Go to the Terminal window
+<img src="https://github.com/skinjester/visual-strategies/blob/master/cli-ui-1.png" vspace="16"/> 
 
+1. **Click** anywhere inside the Terminal window to make it active
+2. **Type** this command and press **Enter**  
+```shell
+./render-512.sh
+```
+# The rendering process begins
+<img src="https://github.com/skinjester/visual-strategies/blob/master/rendering-iterations.png" vspace="16"/> 
