@@ -10,9 +10,9 @@ Right-click on **render-512.sh** and hover over **Open With** to see what applic
 Select **render-512.sh** then **Right-click > Open With** to see what applications can open this file.
 - A list of available applications opens
 - Click **More Apps** to expand the list
-- If you don't already have a preferred text editor, open the script with **Notepad**<br><img src="https://github.com/skinjester/visual-strategies/blob/master/win-texteditor-1a.png" vspace="16"/>
-<br><img src="https://github.com/skinjester/visual-strategies/blob/master/win-texteditor-2a.png" vspace="16"/>
-<br><img src="https://github.com/skinjester/visual-strategies/blob/master/win-texteditor-3.png" vspace="16"/>
+- If you don't already have a preferred text editor, open the script with **Notepad**<br><img src="https://github.com/skinjester/visual-strategies/blob/master/win-texteditor-1a.png" width="300" vspace="16"/>
+<br><img src="https://github.com/skinjester/visual-strategies/blob/master/win-texteditor-2a.png" width="300" vspace="16"/>
+<br><img src="https://github.com/skinjester/visual-strategies/blob/master/win-texteditor-3.png" width="300" vspace="16"/>
 
 # Change the Content Image
 # Upload the edited script to the server with FileZilla
