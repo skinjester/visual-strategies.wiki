@@ -9,13 +9,7 @@ Neural artistic style transfer is a method for repainting images in the style of
 
 The [neural-style code](https://github.com/jcjohnson/neural-style) was written by Justin Johnson, a PhD student in the Stanford Vision Lab. His work implements ideas described in the foundational paper, [A Neural Algorithm of Artistic Style](https://arxiv.org/abs/1508.06576) (Gatys, Ecker, Bethge, 1993). The "AI" for this workshop runs on an Amazon EC2 P3 server. This configuration is specific to this workshop and will only work for the time you're here. Ask me how to replicate this process at home if you're interested.
 
-## Setup
-Before starting you'll need to setup a working environment.  
-- [Setup for macOS](https://github.com/skinjester/visual-strategies/wiki/Setup-for-macOS)    
-- [Setup for Windows](https://github.com/skinjester/visual-strategies/wiki/Setup-for-Windows)     
-
-## Getting Started  
-The server needs three **inputs** before it can synthesize an **output**:
+## The server needs three **inputs** before it can synthesize an **output**:
 
 ### 1. Content image
 The pigeon was cut out of an original photograph and placed on top of a white background, strategically biasing (distorting) the neural net's understanding of the image
@@ -43,5 +37,10 @@ STYLE_SCALE=0.7     # default = 1.0 | range 0.1 to 2.0
 ```
 ### The Output
 The server returns an image after completing the render script. Small renders take about a minute, so its easy to try new things. As an example, this pigeon style took 4 rounds of adjustments and evaluation before arriving at a final image. <br><img src="https://github.com/skinjester/visual-strategies/blob/master/tharkibo.jpg" width="300" vspace="16"/><br>_by Thea Boodhoo @tharkibo_
+
+## Setup
+Before starting you'll need to setup a working environment.  
+- [Setup for macOS](https://github.com/skinjester/visual-strategies/wiki/Setup-for-macOS)    
+- [Setup for Windows](https://github.com/skinjester/visual-strategies/wiki/Setup-for-Windows)   
 
 
