@@ -35,12 +35,11 @@ CONTENT_IMAGE=content-2.jpg
 # Upload the edited script to the server with FileZilla
 The change you made to the script is still in your Desktop user folder. You need to upload this script to the server so that when you run the script it will use the new content image.<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-drag-drop.png" vspace="16"/>
 1. Confirm that FileZilla's right-panel is showing your user folder 
-2. Drag the render-512.sh script from your Desktop user folder into any blank part of the lower-right panel
-3. FileZilla will mention **Target file already exists**, click **OK** to overwite the file
+2. **Drag** the **render-512.sh** script from your Desktop user folder into any empty part of the lower-right panel
+3. FileZilla will alert you that the **Target file already exists**
+4. Click **OK** to overwrite the file
 
 # Render
-<img src="https://github.com/skinjester/visual-strategies/blob/master/cli-ui-1.png" vspace="16"/> 
-
 1. **Click** anywhere inside the Terminal window to make it active
 2. Press the Up-Arrow key on your keyboard to automatically enter the previous command. The Terminal window displays:
 ```shell
@@ -49,14 +48,15 @@ The change you made to the script is still in your Desktop user folder. You need
 3. Press **Enter**
 
 # Review
-The rendering process starts again. When it completes, go to FileZilla 
+The rendering process starts again. When it completes, go back to FileZilla 
 1. In the right-panel click on your user folder
 2. Press the **F5** key to refresh the file listing
-    - The recent rendering job created a new output folder, named **01-temp**
-3. **Select** the **01-temp** folder
-4. **Right-click > Download** the **temp** folder to your Desktop
+    - The recent rendering job created a new output folder, named **02-temp**
+3. **Select** the **02-temp** folder
+4. **Right-click > Download** the **02-temp** folder to your Desktop
 
-# Repeat the process
-Continue working on the render-512.sh previously opened in your Text Editor. This time, choose a different style image
+# Repeat the process with a new style image
+Continue working with the **render-512.sh** script previously opened in your Text Editor. This time, choose a different style image and replace the appropriate file name in the script (the default content image is named **style-basket.jpg**)
+
 
 # Choosing content and style completed
