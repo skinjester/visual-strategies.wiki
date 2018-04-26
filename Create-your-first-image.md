@@ -9,7 +9,7 @@ content-1.jpg | style-basket.jpg
 <img src="https://github.com/skinjester/visual-strategies/blob/master/cli-ui-1.png" vspace="16"/> 
 
 1. **Click** anywhere inside the Terminal window to make it active
-2. **Type** this command:
+2. **Type** this command then press **Enter**
 ```shell
 ./render-512.sh
 ```
