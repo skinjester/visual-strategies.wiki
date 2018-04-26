@@ -15,7 +15,7 @@ Select **render-512.sh** then **Right-click > Open With** to see what applicatio
 <br><img src="https://github.com/skinjester/visual-strategies/blob/master/win-texteditor-3.png" width="300" vspace="16"/>
 
 # Change the Content Image
-Review the images in the pictures folder inside your user folder on the Desktop and make note of the file names (the **render-512.sh** script uses **content-1.jpg** as the default content image)
+Review the images in the **pictures** folder inside your user folder on the Desktop and make note of the file names (the **render-512.sh** script uses **content-1.jpg** as the default content image)
 1. Choose a different image to replace the default.
 
 <img src="https://github.com/skinjester/visual-strategies/blob/master/text-edit-1.png" vspace="16"/>
