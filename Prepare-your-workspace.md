@@ -1,4 +1,5 @@
 # Your username
+<img src="https://github.com/skinjester/visual-strategies/blob/master/octopus.jpg" vspace="16"/>
 
 All workshop participants have been assigned a username. This username corresponds with a user folder on the server.
 1. Using FileZilla you will copy your (remote) user folder from the server to the Desktop. Viewing, editing and creation of files will take place locally on your laptop. When ready to render new images, you will upload the relevant files from your laptop to your (remote) user folder.
