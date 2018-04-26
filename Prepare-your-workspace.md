@@ -5,9 +5,9 @@ All workshop participants have been assigned a username. This username correspon
 2. We will navigate to your (remote) user folder in the Terminal window, which allows you to execute the rendering scripts inside.
 
 # FileZilla user interface
-Your FileZilla window should resemble the screenshots below
-1. Left panel shows your Desktop
-2. Right panel shows your (remote) user folder
+Your FileZilla window will resemble these screenshots after completing the steps that follow:
+1. Left panel will show your Desktop
+2. Right panel will shows your (remote) user folder
 
 ## macOS
 <img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos1.png" vspace="16"/>
