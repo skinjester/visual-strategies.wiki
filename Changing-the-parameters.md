@@ -7,7 +7,7 @@ describe the parameters exposed in the script
 provide examples from jcjohnsom repo of style weight vs content weight
 
 ## Content / Style Tradeoff
-_(these comparisons are included from [jcjohnson's](https://github.com/jcjohnson) [neural-style repository](https://github.com/jcjohnson/neural-style))_
+_(these comparisons are included from [Justin Johnson's](https://github.com/jcjohnson) [neural-style repository](https://github.com/jcjohnson/neural-style))_
 
 The algorithm allows the user to trade-off the relative weight of the style and content reconstruction terms,
 as shown in this example where we port the style of [Picasso's 1907 self-portrait](http://www.wikiart.org/en/pablo-picasso/self-portrait-1907) onto Brad Pitt:
