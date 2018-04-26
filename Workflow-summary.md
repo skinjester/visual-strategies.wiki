@@ -25,7 +25,7 @@ Within either user folder there are three folders and a couple of files.
 - Style images
 
 ## Scripts
-Here is the **render-512.sh** script. It's really just a macro to automate neural-style processing.Scripts are opened in a text editor. Your OS will default to its built-in text editor if you haven't previously installed a different one. Most of this script doesn't need to be touched. The values of interest are here:
+Here is the **render-512.sh** script. It's just a macro to automate neural-style processing. Scripts are opened in a text editor. Your OS will default to its built-in text editor if you haven't previously installed a different one. Most of this script doesn't need to be touched. The values of interest are here:
 
 ```shell
 # Replace this with the filename of your content image
