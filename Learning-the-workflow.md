@@ -6,7 +6,7 @@
 # There are two user folders:
 1. Your **local user folder** is your primary workspace. In it you can view, edit and create new files. Whenever you make changes to this **local user folder**, you must upload those changes to the **remote user folder** where they are managed by the server.
 2. The **remote user folder** contains information the server needs to render images. It also contains temporary folders where output from each rendering job is stored.
-    - It is recommended that you download these temporary output folders to your desktop so you don't lose anything.
+    - It is recommended that you download these temporary output folders to your Desktop so you don't lose anything.
     - Once they are on the Desktop, you may want to give these folders more descriptive names.
 
 Inside this user folder you will see 3 folders and a couple of files.
@@ -18,12 +18,12 @@ Inside this user folder you will see 3 folders and a couple of files.
 
 # You work with 2 different kinds of files; images and scripts.
 
-**Images:**
+## Images
 - Content images
 - Style images
 
-**Scripts:**
-This is the render-512.sh script. It's just a macro to automate neural-style processing. You will open these scripts in a text editor. Your OS will default to its built-in text editor if you haven't installed a different one already.
+## Scripts
+This is the content of the **render-512.sh** script. It's really just a macro to automate neural-style processing. Most of it doesn't need to be touched. This script should be opened in a text editor. Your OS will default to its built-in text editor if you haven't previously installed a different one.
  
 ```shell
 #!/bin/bash
