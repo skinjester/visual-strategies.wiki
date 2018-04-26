@@ -76,3 +76,6 @@ The configuration window is replaced by a UNIX command line.<br><img src="https:
 
 ## You have connected to the server with FileZilla  
 FileZilla shows the files on the server in the panel on the right<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-remote.png" vspace="16"/>
+
+# Setup for Windows completed  
+You are now ready to [Prepare your workspace](https://github.com/skinjester/visual-strategies/wiki/Prepare-your-workspace)
