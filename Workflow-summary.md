@@ -11,7 +11,7 @@ The **remote user folder** contains information the server needs to render image
 - It is recommended that you download these temporary output folders to your Desktop so you don't lose anything.
 - Once they are on the Desktop, you may want to give these folders more descriptive names.
 
-Inside either user folder (local or remote) you will see 3 folders and a couple of files.
+Inside either user folder you will see 3 folders and a couple of files.
 - **pictures:** contains Content and Style images. Several samples are provided to get you started
 - **temp:** contains rendered output
 - **etc:** ignore
