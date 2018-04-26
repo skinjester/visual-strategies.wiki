@@ -4,13 +4,14 @@
 3. Whenever content on the server has changed (a file has been uploaded, a rendering has completed) you must refresh the file listing in FileZilla to view the changes.
  
 # There are two user folders:
-1. Your **local user folder** is your primary workspace. In it you can view, edit and create new files.
-    - Whenever you make changes to this **local user folder**, you must upload those changes to the **remote user folder** where they are managed by the server.
-2. The **remote user folder** contains information the server needs to render images. It also contains temporary folders where output from each rendering job is stored.
-    - It is recommended that you download these temporary output folders to your Desktop so you don't lose anything.
-    - Once they are on the Desktop, you may want to give these folders more descriptive names.
+Your **local user folder** is your primary workspace. In it you can view, edit and create new files.
+- Whenever you make changes to this **local user folder**, you must upload those changes to the **remote user folder** where they are managed by the server.
 
-Inside this user folder you will see 3 folders and a couple of files.
+The **remote user folder** contains information the server needs to render images. It also contains temporary folders where output from each rendering job is stored.
+- It is recommended that you download these temporary output folders to your Desktop so you don't lose anything.
+- Once they are on the Desktop, you may want to give these folders more descriptive names.
+
+Inside either user folder (local or remote) you will see 3 folders and a couple of files.
 - **pictures:** contains Content and Style images. Several samples are provided to get you started
 - **temp:** contains rendered output
 - **etc:** ignore
