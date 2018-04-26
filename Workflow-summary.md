@@ -23,7 +23,7 @@ Inside this user folder you will see 3 folders and a couple of files.
 - Style images
 
 ## Scripts
-Here is the content of the **render-512.sh** script. It's really just a macro to automate neural-style processing. Most of it doesn't need to be touched. Scripts are opened in a text editor. Your OS will default to its built-in text editor if you haven't previously installed a different one.
+Here is the content of the **render-512.sh** script. It's really just a macro to automate neural-style processing. Most of it doesn't need to be touched.
  
 ```shell
 #!/bin/bash
@@ -89,7 +89,7 @@ th ${NEURALSTYLE}neural_style.lua \
 printf "**** user:%s path:%s finished:%s\n" $USER_NAME $OUTPUT_PATH ${OUTPUT_FILENAME%.*} 
 ```
 
-The values in this script that we'll be editing are these:
+Scripts are opened in a text editor. Your OS will default to its built-in text editor if you haven't previously installed a different one. The values in this script that can be edited are here:
 
 ```shell
 # Replace this with the filename of your content image
