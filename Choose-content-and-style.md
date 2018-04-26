@@ -1,0 +1,1 @@
+This is how you choose different content and style images and submit them for rendering then copy the output from the server to the desktop where you will review it
