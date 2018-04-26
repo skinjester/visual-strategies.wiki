@@ -12,11 +12,11 @@
 
 # Activities
 - [Create your first image](https://github.com/skinjester/visual-strategies/wiki/Create-your-first-image)
-- [Learning the workflow](https://github.com/skinjester/visual-strategies/wiki/Learning-the-workflow)
 - [Choosing content and style](https://github.com/skinjester/visual-strategies/wiki/Choosing-content-and-style)
 - Changing the parameters
 - Manipulating input
 - High-resolution output
+- [Workflow summary](https://github.com/skinjester/visual-strategies/wiki/Workflow-summary)
 
 # [Reference](https://github.com/skinjester/visual-strategies/wiki/Reference)  
 # [Definitions](https://github.com/skinjester/visual-strategies/wiki/Definitions)<br><br>  
