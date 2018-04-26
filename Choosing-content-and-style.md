@@ -25,8 +25,7 @@ Review the images in the **pictures** folder inside your user folder on the Desk
 # Replace this with the filename of your content image
 CONTENT_IMAGE=content-1.jpg
 ```
-3. Replace the default file name with the new file name:
-    - If the filename of the replacement image is **content-2.jpg,** you would type:
+3. Replace the default file name with the new file name. For example, if the file name of the replacement image is **content-2.jpg,** you would type:
 ```shell
 # Replace this with the filename of your content image
 CONTENT_IMAGE=content-2.jpg
