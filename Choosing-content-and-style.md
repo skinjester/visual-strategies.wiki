@@ -1,5 +1,5 @@
 
-In order to choose different content and style images we must edit the `render-512.sh` script found in your Desktop user folder. After editing the script, we'll upload the file to your remote user folder, where it will overwrite the script we ran to create our first images.
+In order to choose different content and style images we must edit the **render-512.sh** script found in your Desktop user folder. After editing the script, we'll upload the file to your remote user folder, where it will overwrite the script we ran to create our first images.<br><img src="https://github.com/skinjester/visual-strategies/blob/master/macos-texteditor.png" vspace="16"/>
 
 # Open the script in a text editor
 ## macOS
