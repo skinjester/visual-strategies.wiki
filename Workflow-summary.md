@@ -127,7 +127,7 @@ The temp folder will appear on your Desktop shortly. Open it and view the files 
 - **render-512.png:** this is the fully rendered image after 1000 iterations of _neural-style_
 - **render-512_###.png:** these are the intermediate results, saved every 100 iterations
 
-# FileZilla Left & Right panels
+# FileZilla's Left & Right panels
 - Folders and files on your laptop are shown in the left-panel
 - Folders and files on the server are shown in the right-panel
 
