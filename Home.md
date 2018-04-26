@@ -19,7 +19,7 @@ The pigeon was cut out of an original photograph and placed on top of a white ba
 <img src="https://github.com/skinjester/visual-strategies/blob/master/06-klimt-sm.jpg" width="300" vspace="16"/>
 
 ### 3. Render script
-This batch file automates the setup and rendering of neural style transfer images. No programming experience is required. Instead, we'll open the scripts I've provided and edit the file names to match the images we use. Later, as we work with personal styling we'll change some parameter values to see the effect on the outcome. 
+This batch file automates the setup and rendering of neural style transfer images. **No programming experience is required.** Instead, we'll open the scripts I've provided and edit the file names to match the images we use. Later, as we work with personal styling we'll change some parameter values to see the effect on the outcome. 
 
 ```Shell
 # Replace this with the filename of your content image
