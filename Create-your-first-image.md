@@ -52,5 +52,5 @@ The rendering process starts again. When it completes, go to FileZilla
 Open this folder and view the images inside. If you were to compare them with your previous output you'd find they were identical. It's important to note that neural artistic style transfer is a deterministic process. Given the same inputs, it will always produce the same output.
 
 # Create your first image completed
-
+You are now ready to [Choose content and style](https://github.com/skinjester/visual-strategies/wiki/Choosing-content-and-style)
 
