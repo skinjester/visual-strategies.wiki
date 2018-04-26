@@ -114,7 +114,7 @@ printf "**** user:%s path:%s finished:%s\n" $USER_NAME $OUTPUT_PATH ${OUTPUT_FIL
 ./render-512.sh
 ```
 
-# Transferring output from the server to the Desktop
+# Transferring output from the server to the Desktop with FileZilla
 We use FileZilla to transfer the output from the server to the Desktop where we can store it and more easily view it. The output of the server is volatile and goes away when the server is shutdown, so anything you want to keep must be downloaded to your laptop. 
 
 1. In the right-panel click on your user folder
