@@ -1,4 +1,4 @@
-The script you've been running to produce images renders them at 512 pixels (measured on the long side). This is a good size to experiment with since it renders quickly, but larger resolutions are possible.
+The script you've been running to produce images renders them at 512 pixels (measured on the long side). This is a good size to experiment with since it renders quickly, but larger resolutions are also possible.
 
 To render images at 2048 pixels, simply use the **render-2048.sh** script. To run this script, go to the Terminal window and type:
 
@@ -6,7 +6,10 @@ To render images at 2048 pixels, simply use the **render-2048.sh** script. To ru
 ./render-2048.sh
 ```
 
-# But, it looks different
+# It takes longer
+By comparision to your 512px renders which take about a minute to complete on a single [GPU](https://github.com/skinjester/visual-strategies/wiki/Definitions), these larger renderings take about 5 minutes, using 4 GPU's. The computational requirements are non-trivial. Rendering at 2048px on a standard laptop might take a day or more(!)
+
+# It looks different
 Neural style transfer is resolution-specific. The parameters don't necessarily behave the same way at 2048px as they do at 512px.
 
 render-512.sh | render-2048.sh
