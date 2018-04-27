@@ -30,6 +30,6 @@ You may find that you prefer the results in the larger output. Neither outcome i
 You can render at any resolution the hardware is capable of, but the resolution of your style image determines the maximum resolution. Rendering images larger than your style image doesn't necessarily look bad, but details become softer than they might ordinarily be due to scaling issues.
 
 # The ultimate size
-This is ultimately determined by your available hardware. Even on the supercomputer we're using, the maximum rendering size is limited to about 3600px using the method we're learning about. There are many variations of this algorithm however, some are specialized for rendering really large, some are specialized for real time rendering, and others are specialized for video processing. 
+The maximum rendering size is determined by your available hardware. Even on the supercomputer we're using, the maximum rendering size is limited to about 3600px using the method we're learning about. At this maximum size, the computer will sometimes run out of memory in mid-render. There are many variations of this algorithm however, some are specialized for rendering really large, some are specialized for real time rendering, and others are specialized for video processing. 
 
 
