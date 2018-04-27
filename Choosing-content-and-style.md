@@ -51,9 +51,10 @@ The change you made to the script is still in your Desktop user folder. You need
 The rendering process starts again. When it completes, go back to FileZilla 
 1. In the right-panel click on your user folder
 2. Press the **F5** key to refresh the file listing
-    - The recent rendering job created a new output folder, named **02-temp**
-3. **Select** the **02-temp** folder
-4. **Right-click > Download** the **02-temp** folder to your Desktop
+    - The recent rendering job created a new output folder, named  **##-temp**
+    - everytime you start a rendering job, a new **##-temp** folder is created, where **##** will be some value like **01, 02, 03, etc..**.
+3. **Select** the **##-temp** folder
+4. **Right-click > Download** the **##-temp** folder to your Desktop
 
 # Repeat the process with a new style image
 Continue working with the **render-512.sh** script previously opened in your Text Editor. This time, choose a different style image and replace the appropriate file name in the script (the default content image is named **style-basket.jpg**)
