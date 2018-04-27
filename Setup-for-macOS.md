@@ -54,19 +54,33 @@ FileZilla shows the files on the server in the panel on the right<br><img src="h
 4. Double-click **Terminal.app** to launch it and the Terminal window opens<br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-window.png" vspace="16"/> 
 
 ## Connect to the server with the Terminal    
-1. **Copy** this command: `cd ./Desktop`
-    1. **Click** anywhere in the Terminal window
-    1. **Right-click > Paste**
-    1. Press **Enter**<br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-paste.png" vspace="16"/><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-paste-1.png" /><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-paste-2.png" />
+**Copy** this command
 
-4. **Copy** this command `chmod 400 synthetic_rsa.pem`
-    1. **Click** anywhere in the Terminal window
-    1. **Right-click > Paste** then press **Enter** <br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-chmod.png" vspace="16"/>
+```
+cd ./Desktop
+```
 
-5. **Copy** this command `ssh -i "synthetic_rsa.pem" ubuntu@ec2-35-167-240-54.us-west-2.compute.amazonaws.com`
-    1. **Click** anywhere in the Terminal window
-    1. **Right-click > Paste** then press **Enter**
-    1. Type `yes` in response to the security warning that appears, then press **Enter** <br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-2.png" vspace="16"/>
+1. **Click** anywhere in the Terminal window
+1. **Right-click > Paste** then press **Enter**<br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-paste.png" vspace="16"/><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-paste-1.png" /><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-paste-2.png" />
+
+**Copy** this command
+
+```
+chmod 400 synthetic_rsa.pem
+```
+
+1. **Click** anywhere in the Terminal window
+1. **Right-click > Paste** then press **Enter** <br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-chmod.png" vspace="16"/>
+
+**Copy** this command
+
+```
+ssh -i "synthetic_rsa.pem" ubuntu@ec2-18-236-133-242.us-west-2.compute.amazonaws.com
+``` 
+   
+1. **Click** anywhere in the Terminal window
+1. **Right-click > Paste** then press **Enter**
+1. Type `yes` in response to the security warning that appears, then press **Enter** <br><img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-2.png" vspace="16"/>
 
 ## You have connected to the server with the Terminal  
 <img src="https://github.com/skinjester/visual-strategies/blob/master/terminal-connected.png" vspace="16"/>  
