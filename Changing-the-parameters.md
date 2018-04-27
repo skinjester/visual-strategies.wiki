@@ -4,8 +4,6 @@ describe the parameters exposed in the script
     - the ratio between these two values makes a difference
     - the magnitude of these two values makes a difference
 
-provide examples from jcjohnsom repo of style weight vs content weight
-
 ## Content / Style Tradeoff
 _(these comparisons are included from [Justin Johnson's](https://github.com/jcjohnson) [neural-style repository](https://github.com/jcjohnson/neural-style))_
 
