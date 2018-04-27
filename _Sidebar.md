@@ -9,7 +9,7 @@
 - [Create your first image](https://github.com/skinjester/visual-strategies/wiki/Create-your-first-image)
 - [Choosing content and style](https://github.com/skinjester/visual-strategies/wiki/Choosing-content-and-style)
 - [Changing the parameters](https://github.com/skinjester/visual-strategies/wiki/Changing-the-parameters)
-- Manipulating input
+- [Manipulating input](https://github.com/skinjester/visual-strategies/wiki/Manipulating-Input)
 - High-resolution output
 - [Workflow summary](https://github.com/skinjester/visual-strategies/wiki/Workflow-summary)
 
