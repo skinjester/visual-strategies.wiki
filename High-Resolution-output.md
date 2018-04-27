@@ -27,6 +27,9 @@ These images are clearly similar, but the 2048px isn't as well defined. The styl
 You may find that you prefer the results in the larger output. Neither outcome is right or wrong. However, if you are trying to match earlier results you'll probably need to explore some new values to make it look the way you want.
 
 # The size of the style image determines your maximum resolution
-You can render at any resoljution the ghardware is capable of, but the resolution of your style image determines the maximum resolution. Rendering images larger than your style image doesn't necessarily look bad, but details become softer than they might ordinarily be due to scaling issues.
+You can render at any resolution the hardware is capable of, but the resolution of your style image determines the maximum resolution. Rendering images larger than your style image doesn't necessarily look bad, but details become softer than they might ordinarily be due to scaling issues.
+
+# The ultimate size
+This is ultimately determined by your available hardware. Even on the supercomputer we're using, the maximum rendering size is limited to about 3600px using the method we're learning about. There are many variations of this algorithm however, some are specialized for rendering really large, some are specialized for real time rendering, and others are specialized for video processing. 
 
 
