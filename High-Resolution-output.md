@@ -12,10 +12,18 @@ By comparision to your 512px renders which take about a minute to complete on a 
 # It looks different
 Neural style transfer is resolution-specific. The parameters don't necessarily behave the same way at 2048px as they do at 512px.
 
+```
+STYLE_WEIGHT=8e3
+CONTENT_WEIGHT=2e3
+STYLE_SCALE=0.7
+```
+
 render-512.sh | render-2048.sh
 :-------------------------:|:-------------------------:
 <img src="https://github.com/skinjester/visual-strategies/blob/master/render-512.png" width='320' vspace="16"/>  |  <img src="https://github.com/skinjester/visual-strategies/blob/master/render-2048.png" width='320' vspace="16"/>
 
-These images are clearly similar, but the 2048px isn't as well defined. The styling feels looser. This is because although the features of the content and style image haven't changed, the size of the features has. There are more pixels in the larger features, and this throws off the content weight, style weight and style scale values.
+These images are clearly similar, but the 2048px isn't as well defined. The styling feels looser. This is Although the features of the content and style image haven't changed, the size of the features has. There are more pixels in the larger features, and this throws off the content weight, style weight and style scale values.
 
 You may find that you prefer the larger output. Neither of these outcomes is right or wrong. However, if you are trying to match earlier results you'll probably need to explore some new values to make it look the way you want.
+
+
