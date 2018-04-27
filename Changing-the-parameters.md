@@ -36,3 +36,6 @@ From left to right, `STYLE_SCALE` is 2.0, 1.0, and 0.5.
 <img src="https://raw.githubusercontent.com/jcjohnson/neural-style/master/examples/outputs/golden_gate_starry_scale05.png" height=175px>
 </div>
 provide examples of the default images with values of different magnitudes, but same ratio 
+
+# Changing the parameters completed
+You are now ready to [Manipulate the input pictures]()
