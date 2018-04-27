@@ -10,7 +10,7 @@ provide examples from jcjohnsom repo of style weight vs content weight
 _(these comparisons are included from [Justin Johnson's](https://github.com/jcjohnson) [neural-style repository](https://github.com/jcjohnson/neural-style))_
 
 The algorithm allows the user to trade-off the relative weight of the style and content reconstruction terms,
-as shown in this example where we port the style of [Picasso's 1907 self-portrait](http://www.wikiart.org/en/pablo-picasso/self-portrait-1907) onto Brad Pitt:
+as shown in this example where we port the style of Picasso's 1907 self-portrait onto Brad Pitt:
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/jcjohnson/neural-style/master/examples/inputs/picasso_selfport1907.jpg" height="220px">
