@@ -10,7 +10,7 @@
 - [Choosing content and style](https://github.com/skinjester/visual-strategies/wiki/Choosing-content-and-style)
 - [Changing the parameters](https://github.com/skinjester/visual-strategies/wiki/Changing-the-parameters)
 - [Manipulating input](https://github.com/skinjester/visual-strategies/wiki/Manipulating-Input)
-- High-resolution output
+- [High-resolution output](https://github.com/skinjester/visual-strategies/wiki/High-Resolution-output)
 - [Workflow summary](https://github.com/skinjester/visual-strategies/wiki/Workflow-summary)
 
 # [Reference](https://github.com/skinjester/visual-strategies/wiki/Reference)  
