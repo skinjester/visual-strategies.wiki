@@ -24,6 +24,9 @@ render-512.sh | render-2048.sh
 
 These images are clearly similar, but the 2048px isn't as well defined. The styling feels looser. This is Although the features of the content and style image haven't changed, the size of the features has. There are more pixels in the larger features, and this throws off the content weight, style weight and style scale values.
 
-You may find that you prefer the larger output. Neither of these outcomes is right or wrong. However, if you are trying to match earlier results you'll probably need to explore some new values to make it look the way you want.
+You may find that you prefer the results in the larger output. Neither outcome is right or wrong. However, if you are trying to match earlier results you'll probably need to explore some new values to make it look the way you want.
+
+# The size of the style image determines your maximum resolution
+You can render at any resoljution the ghardware is capable of, but the resolution of your style image determines the maximum resolution. Rendering images larger than your style image doesn't necessarily look bad, but details become softer than they might ordinarily be due to scaling issues.
 
 
