@@ -36,7 +36,7 @@ STYLE_SCALE=0.7     # default = 1.0 | range 0.1 to 2.0
 ### other stuff... (hidden for clarity)
 ```
 ### The Output
-The server returns an image after completing the render script. Small renders take about a minute, so its easy to try new things. As an example, this pigeon style took 4 rounds of adjustments and evaluation before arriving at a final image. <br><img src="https://github.com/skinjester/visual-strategies/blob/master/tharkibo.jpg" width="300" vspace="16"/><br>_by Thea Boodhoo @tharkibo_
+The server returns an image after completing the render script. Small renders take about a minute, so its easy to try new things. As an example, this pigeon style took 4 rounds of adjustments and evaluation before arriving at a final image. <br><img src="https://github.com/skinjester/visual-strategies/blob/master/tharkibo.jpg" width="300" vspace="16"/><br>_by Thea Boodhoo [@tharkibo](https://twitter.com/search?q=tharkibo&src=typd)_
 
 ## Setup
 Before starting you'll need to setup a working environment.  
