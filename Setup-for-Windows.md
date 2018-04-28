@@ -2,6 +2,7 @@ To connect with the server we will download, install and configure:
 - A **server access key**, which serves as a kind of password for logging in to the server.
 - **PuTTY,** an open source terminal emulator. This provides a command prompt to the server which lets you start, stop and monitor the image rendering process. 
 - **FileZilla,** an open source file transfer application. This provides a drag and drop interface for transferring files between the server and your laptop. 
+- _Optional._ **Sublime Text**, a fantastic text editor. This will allow you to edit the rendering scripts we'll be using during the workshop
 
 # Download the software  
 **Save the server access key to the Desktop:**  
