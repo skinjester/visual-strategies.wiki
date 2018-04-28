@@ -85,5 +85,10 @@ The configuration window is replaced by a UNIX command line.<br><img src="https:
 ## You have connected to the server with FileZilla  
 FileZilla shows the files on the server in the panel on the right<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-remote.png" vspace="16"/>
 
+# Install Sublime Text
+_Do you already use a text editor? If so, you can skip this step._
+1. Find the FileZilla installer on the desktop and launch it<br><img src="https://github.com/skinjester/visual-strategies/blob/master/sublime-text-installer.png" vspace="16"/> 
+2. Follow the installation prompts and confirm everything
+
 # Setup for Windows completed  
 You are now ready to [Prepare your workspace](https://github.com/skinjester/visual-strategies/wiki/Prepare-your-workspace)
