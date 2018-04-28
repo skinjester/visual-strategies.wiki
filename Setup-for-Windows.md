@@ -14,7 +14,15 @@ To connect with the server we will download, install and configure:
 
 **Save the FileZilla installer to the Desktop:**   
 - Right click on the link below and choose _Save link as..._   
-[FileZilla_3.32.0_win64-setup.exe](https://dl2.cdn.filezilla-project.org/client/FileZilla_3.32.0_win64-setup.exe)  
+[FileZilla_3.32.0_win64-setup.exe](https://dl2.cdn.filezilla-project.org/client/FileZilla_3.32.0_win64-setup.exe) 
+
+## You will need a text editor
+Do you already use a text editor? If so, you can skip this step. If you've never installed a text editor before, or aren't sure if you have one installed already, you can download one here:
+
+**Save the Sublime Text installer to the Desktop:**   
+- Right click on the link below and choose _Save link as..._   
+[Sublime Text Build 3143 x64 Setup.exe](https://download.sublimetext.com/Sublime%20Text%20Build%203143%20x64%20Setup.exe) 
+
 
 # Install PuTTY 
 1. Find the PuTTY installer on the desktop and launch it<br><img src="https://github.com/skinjester/visual-strategies/blob/master/putty-installer-icon.png" vspace="16"/> 
