@@ -75,7 +75,7 @@ chmod 400 synthetic_rsa.pem
 **Copy** this command
 
 ```
-ssh -i "synthetic_rsa.pem" ubuntu@ec2-18-236-133-242.us-west-2.compute.amazonaws.com
+ssh -i "synthetic_rsa.pem" ubuntu@ec2-34-212-90-250.us-west-2.compute.amazonaws.com
 ``` 
    
 1. **Click** anywhere in the Terminal window
