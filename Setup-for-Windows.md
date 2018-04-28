@@ -4,6 +4,8 @@ To connect with the server we will download, install and configure:
 - **FileZilla,** an open source file transfer application. This provides a drag and drop interface for transferring files between the server and your laptop. 
 - _Optional._ **Sublime Text**, a fantastic text editor. This will allow you to edit the rendering scripts we'll be using during the workshop
 
+Read through these configuration steps. If you feel that it might take you a while to step through them, let me know. I would be happy to configure your machine for you. All the software used is either open source or from a trusted provider. I want to make the best use of your time while you're here and introduce you to the neural net we'll use to make artwork.
+
 # Download the software  
 **Save the server access key to the Desktop:**  
 - Right click on the link below and choose _Save link as..._:  
