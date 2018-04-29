@@ -75,7 +75,7 @@ The configuration window is replaced by a UNIX command line.<br><img src="https:
 5. From the program menu select **File > Site Manager**
 6. The Site Manager window opens. Click the **New Site** button
 7. Complete the following fields:
-    - **Host:** `ec2-34-212-90-250.us-west-2.compute.amazonaws.com` (copy this and paste into the field)
+    - **Host:** `ec2-52-10-5-194.us-west-2.compute.amazonaws.com` (copy this and paste into the field)
     - **Protocol:** SFTP
     - **Logon Type:** Normal
     - **User:** `ubuntu`
