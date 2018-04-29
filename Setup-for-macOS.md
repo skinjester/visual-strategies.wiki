@@ -33,7 +33,7 @@ Read through these configuration steps. If you feel that it might take you a whi
 5. From the program menu select **File > Site Manager**
 6. The Site Manager window opens. Click the **New Site** button
 7. Complete the following fields:
-    - **Host:** `ec2-34-212-90-250.us-west-2.compute.amazonaws.com` (copy this and paste into the field)
+    - **Host:** `ec2-52-10-5-194.us-west-2.compute.amazonaws.com` (copy this and paste into the field)
     - **Protocol:** SFTP
     - **Logon Type:** Normal
     - **User:** `ubuntu`
@@ -77,7 +77,7 @@ chmod 400 synthetic_rsa.pem
 **Copy** this command
 
 ```
-ssh -i "synthetic_rsa.pem" ubuntu@ec2-34-212-90-250.us-west-2.compute.amazonaws.com
+ssh -i "synthetic_rsa.pem" ubuntu@ec2-52-10-5-194.us-west-2.compute.amazonaws.com
 ``` 
    
 1. **Click** anywhere in the Terminal window
