@@ -15,12 +15,9 @@ To connect with the server we will download
 Read through these configuration steps. If you feel that it might take you a while to step through them, let me know. I would be happy to configure your machine. All the software used is either open source or from a trusted provider. I want to make the best use of your time while you're here and introduce you to the neural net we'll use to make artwork.
 
 # Install FileZilla  
-1. Find the FileZilla installer on the Desktop and double-click<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-icon.png" vspace="16"/> 
-
-2. The application appears on the Desktop. Double-click to launch it<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-app-icon.png" vspace="16"/>
-
-3. Click **Open** when MacOS asks if you are sure you want to open this application<br><img src="https://github.com/skinjester/visual-strategies/blob/master/filezilla-macos-alert-2.png" vspace="16"/> . 
-
+1. Find the FileZilla installer on the Desktop and double-click
+2. The application appears on the Desktop. Double-click to launch it
+3. Click **Open** when MacOS asks if you are sure you want to open this application
 4. FileZilla launches when installation completes
 
 ## Configure FileZilla 
